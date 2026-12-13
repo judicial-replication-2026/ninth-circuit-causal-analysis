@@ -1,0 +1,38 @@
+requested_case,docket,decision_date_cl,status_cl,court_id,source_url_cl,exact_match,more_pages,valid_api_record,hearing_id,hearing_date,valid_hearing_match
+12-70079,12-70079,2015-06-09,unpublished,ca9,https://www.courtlistener.com/opinion/2806621/physicians-for-social-responsibility-los-angeles-v-us-environmental/,TRUE,FALSE,TRUE,184,2014-10-22,TRUE
+12-72358,12-72358,2015-07-06,unpublished,ca9,https://www.courtlistener.com/opinion/2814661/cbe-v-epa/,TRUE,FALSE,TRUE,185,2014-10-22,TRUE
+12-72358,No. 12-72358,2015-07-06,published,ca9,https://www.courtlistener.com/opinion/8694562/communities-for-a-better-environment-v-us-environmental-protection/,TRUE,FALSE,TRUE,185,2014-10-22,TRUE
+13-10563,13-10563,2014-11-14,published,ca9,https://www.courtlistener.com/opinion/2751516/united-states-v-michael-martinez/,TRUE,FALSE,TRUE,76,2014-09-10,TRUE
+13-10384,13-10384,2015-07-07,unpublished,ca9,https://www.courtlistener.com/opinion/2814983/united-states-v-ronald-mcgregor/,TRUE,FALSE,TRUE,75,2014-09-10,TRUE
+12-70147,12-70147,2014-09-03,unpublished,ca9,https://www.courtlistener.com/opinion/2723857/ricardo-rivera-gomez-v-eric-holder-jr/,TRUE,FALSE,TRUE,1,2014-08-04,TRUE
+13-35190,"13-35190, 13-35245",2015-05-01,unpublished,ca9,https://www.courtlistener.com/opinion/2798112/timothy-blixseth-v-yellowstone-mountain-club/,TRUE,FALSE,TRUE,2,2014-08-04,TRUE
+13-50470,13-50470,2014-08-27,unpublished,ca9,https://www.courtlistener.com/opinion/2721881/united-states-v-mike-niko/,TRUE,FALSE,TRUE,3,2014-08-04,TRUE
+13-56615,13-56615,2015-05-18,published,ca9,https://www.courtlistener.com/opinion/2801464/daniel-zavala-v-richard-ives/,TRUE,FALSE,TRUE,4,2014-08-04,TRUE
+13-56806,13-56806,2014-11-07,published,ca9,https://www.courtlistener.com/opinion/2749075/the-people-of-the-state-of-cal-v-intelligender-llc/,TRUE,FALSE,TRUE,5,2014-08-04,TRUE
+14-56075,14-56075,2014-08-22,published,ca9,https://www.courtlistener.com/opinion/2720239/geraldine-doyle-v-onewest-bank-fsb/,TRUE,FALSE,TRUE,6,2014-08-04,TRUE
+10-55423,10-55423,2014-09-03,unpublished,ca9,https://www.courtlistener.com/opinion/2723433/jerome-scott-sr-v-sylvia-garcia/,TRUE,FALSE,TRUE,7,2014-08-05,TRUE
+12-72383,12-72383,2014-08-27,unpublished,ca9,https://www.courtlistener.com/opinion/2721446/nader-ben-ghalba-v-eric-holder-jr/,TRUE,FALSE,TRUE,9,2014-08-05,TRUE
+13-35113,13-35113,2015-02-11,unpublished,ca9,https://www.courtlistener.com/opinion/2778881/timothy-blixseth-v-brian-a-glasser/,TRUE,FALSE,TRUE,10,2014-08-05,TRUE
+13-50584,"13-50584, 13-50595",2014-10-07,unpublished,ca9,https://www.courtlistener.com/opinion/2740381/united-states-v-ramon-andrade-castillo/,TRUE,FALSE,TRUE,11,2014-08-05,TRUE
+14-35159,"14-35159, 14-35160",2014-10-09,unpublished,ca9,https://www.courtlistener.com/opinion/2741362/glasser-v-blixseth-in-re-yellowstone-mountain-club-llc/,TRUE,FALSE,TRUE,12,2014-08-05,TRUE
+10-56201,10-56201,2014-08-29,unpublished,ca9,https://www.courtlistener.com/opinion/2722299/ashley-lowe-v-deborah-k-johnson/,TRUE,FALSE,TRUE,13,2014-08-06,TRUE
+10-56466,10-56466,2014-08-27,unpublished,ca9,https://www.courtlistener.com/opinion/2721444/united-states-v-william-mccray/,TRUE,FALSE,TRUE,14,2014-08-06,TRUE
+12-50152,12-50152,2014-09-05,unpublished,ca9,https://www.courtlistener.com/opinion/2724115/united-states-v-edward-ferguson/,TRUE,FALSE,TRUE,17,2014-08-07,TRUE
+12-56404,12-56404,2014-08-27,unpublished,ca9,https://www.courtlistener.com/opinion/2721445/us-securities-exchange-commission-v-brookstreet-securities-corp/,TRUE,FALSE,TRUE,18,2014-08-07,TRUE
+12-56690,12-56690,2014-08-29,unpublished,ca9,https://www.courtlistener.com/opinion/2722296/reginald-smith-v-county-of-los-angeles/,TRUE,FALSE,TRUE,19,2014-08-07,TRUE
+09-73454,09-73454,2014-09-10,unpublished,ca9,https://www.courtlistener.com/opinion/2731913/yongji-quan-v-eric-holder-jr/,TRUE,FALSE,TRUE,20,2014-08-08,TRUE
+12-56405,12-56405,2014-10-24,unpublished,ca9,https://www.courtlistener.com/opinion/2745598/nuscience-corp-v-robert-henkel/,TRUE,FALSE,TRUE,21,2014-08-08,TRUE
+13-50132,13-50132,2016-03-22,unpublished,ca9,https://www.courtlistener.com/opinion/3187790/united-states-v-pablo-palacios-gomez/,TRUE,FALSE,TRUE,22,2014-08-08,TRUE
+13-10452,13-10452,2014-08-25,unpublished,ca9,https://www.courtlistener.com/opinion/2720591/united-states-v-german-acosta-salinas/,TRUE,FALSE,TRUE,23,2014-08-11,TRUE
+12-16256,"12-16256, 12-16827",2014-10-28,unpublished,ca9,https://www.courtlistener.com/opinion/2746156/wendy-collier-v-reliastar-life-insurance/,TRUE,FALSE,TRUE,36,2014-08-15,TRUE
+12-16448,12-16448,2014-08-25,unpublished,ca9,https://www.courtlistener.com/opinion/2720596/marcus-may-v-att-umbrella-benefit-plan-1/,TRUE,FALSE,TRUE,28,2014-08-13,TRUE
+12-35526,12-35526,2014-08-29,unpublished,ca9,https://www.courtlistener.com/opinion/2722295/united-states-v-dennis-suesue/,TRUE,FALSE,TRUE,31,2014-08-14,TRUE
+12-35852,12-35852,2014-08-29,unpublished,ca9,https://www.courtlistener.com/opinion/2722298/fredilito-tumbaga-v-united-states/,TRUE,FALSE,TRUE,32,2014-08-14,TRUE
+12-36034,12-36034,2014-11-12,unpublished,ca9,https://www.courtlistener.com/opinion/2750615/shell-gulf-of-mexico-inc-v-center-for-biological-diversity-inc/,TRUE,FALSE,TRUE,25,2014-08-13,TRUE
+13-10143,13-10143,2014-11-05,unpublished,ca9,https://www.courtlistener.com/opinion/2748373/united-states-v-suibin-zhang/,TRUE,FALSE,TRUE,35,2014-08-14,TRUE
+13-17339,13-17339,2014-08-25,published,ca9,https://www.courtlistener.com/opinion/3066200/murphy-v-sloan/,TRUE,FALSE,TRUE,29,2014-08-13,TRUE
+13-17339,13-17339,2014-08-25,published,ca9,https://www.courtlistener.com/opinion/2720685/murphy-v-sloan/,TRUE,FALSE,TRUE,29,2014-08-13,TRUE
+13-35709,13-35709,2014-09-03,published,ca9,https://www.courtlistener.com/opinion/2723329/alaska-community-action-on-toxics-v-aurora-energy-services-llc/,TRUE,FALSE,TRUE,26,2014-08-13,TRUE
+13-35709,No. 13-35709,2014-09-03,published,ca9,https://www.courtlistener.com/opinion/8441951/alaska-community-action-on-toxics-v-aurora-energy-services-llc/,TRUE,FALSE,TRUE,26,2014-08-13,TRUE
+13-70162,13-70162,2014-10-07,unpublished,ca9,https://www.courtlistener.com/opinion/2740388/jonathan-reyes-v-eric-holder-jr/,TRUE,FALSE,TRUE,30,2014-08-13,TRUE
+14-15139,14-15139,2015-01-15,published,ca9,https://www.courtlistener.com/opinion/2770321/city-of-san-jose-v-office-of-the-commissioner-of-baseball/,TRUE,FALSE,TRUE,24,2014-08-12,TRUE
