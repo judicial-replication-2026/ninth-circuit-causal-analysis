@@ -328,7 +328,7 @@ table(base$outcome_status_official)
 # Count available outcome observations
 sum(!is.na(base$precedent_official))
 
-# A supplementary data extraction audit is provided 
+
 
 
 
