@@ -1,0 +1,13 @@
+term,Model 1,Model 2,Model 3
+(Intercept),-1.045*** (0.155),-1.461*** (0.379),-1.224** (0.450)
+videoVideo,0.245 (0.246),0.243 (0.266),0.219 (0.294)
+panel_has_femalePresent,NA,0.346 (0.316),0.265 (0.334)
+panel_has_minorityPresent,NA,-0.031 (0.271),0.036 (0.301)
+democratic_group2,NA,0.100 (0.338),0.305 (0.353)
+democratic_group3,NA,0.382 (0.357),0.504 (0.382)
+case_type_groupAgency,NA,NA,-2.806*** (0.705)
+case_type_groupCriminal,NA,NA,-0.684 (0.354)
+case_type_groupHabeas,NA,NA,-1.385*** (0.409)
+case_type_groupPrisoner,NA,NA,0.513 (0.747)
+case_type_groupOther,NA,NA,0.797 (0.627)
+origin_groupNon-district Court,NA,NA,1.735** (0.560)

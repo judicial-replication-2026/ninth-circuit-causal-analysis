@@ -1,0 +1,349 @@
+hearing_id,case_num,case_name,hearing_date,hearing_location,video,precedent,case_type,case_origin,judge_1_final,judge_2_final,judge_3_final,panel_n_female,panel_n_minority,panel_has_female,panel_has_minority,panel_n_democratic
+1,12-70147,"Ricardo Rivera-Gomez v. Eric Holder, Jr.",2014-08-04,"Pasadena, CA",0,0,Agency,Board of Immigration Appeals,Stephen Reinhardt,Kim McLane Wardlaw,Consuelo M. Callahan,2,2,1,1,2
+2,13-35190,"Timothy Blixseth, et al v. Yellowstone Mountain Club, et al",2014-08-04,"Pasadena, CA",0,0,Bankruptcy,District Court,Alex Kozinski,Richard A. Paez,Marsha S. Berzon,1,1,1,1,2
+3,13-50470,USA v. Mike Niko,2014-08-04,"Pasadena, CA",0,0,Criminal,District Court,Stephen Reinhardt,Kim McLane Wardlaw,Consuelo M. Callahan,2,2,1,1,2
+4,13-56615,Daniel Zavala v. Richard Ives,2014-08-04,"Pasadena, CA",0,1,Habeas,District Court,Stephen Reinhardt,Kim McLane Wardlaw,Consuelo M. Callahan,2,2,1,1,2
+5,13-56806,"The People of the State of Cal v. Intelligender, LLC",2014-08-04,"Pasadena, CA",0,1,Civil,District Court,Stephen Reinhardt,Kim McLane Wardlaw,Consuelo M. Callahan,2,2,1,1,2
+6,14-56075,"Geraldine Doyle v. OneWest Bank, FSB",2014-08-04,"Pasadena, CA",0,1,Civil,District Court,Stephen Reinhardt,Kim McLane Wardlaw,Consuelo M. Callahan,2,2,1,1,2
+7,10-55423,"Jerome Scott, Sr. v. Sylvia Garcia",2014-08-05,"Pasadena, CA",0,0,Habeas,District Court,Stephen Reinhardt,Kim McLane Wardlaw,Consuelo M. Callahan,2,2,1,1,2
+8,12-57315,"C. W., et al v. Capistrano USD",2014-08-05,"Pasadena, CA",0,1,Civil,District Court,Stephen Reinhardt,Kim McLane Wardlaw,Consuelo M. Callahan,2,2,1,1,2
+9,12-72383,"Nader Ben Ghalba v. Eric Holder, Jr.",2014-08-05,"Pasadena, CA",0,0,Agency,Board of Immigration Appeals,Stephen Reinhardt,Kim McLane Wardlaw,Consuelo M. Callahan,2,2,1,1,2
+10,13-35113,"in re: Timothy Blixseth v. Brian A. Glasser, et al",2014-08-05,"Pasadena, CA",0,0,Bankruptcy,District Court,Alex Kozinski,Richard A. Paez,Marsha S. Berzon,1,1,1,1,2
+11,13-50584,USA v. Ramon Andrade-Castillo,2014-08-05,"Pasadena, CA",0,0,Criminal,District Court,Stephen Reinhardt,Kim McLane Wardlaw,Consuelo M. Callahan,2,2,1,1,2
+12,14-35159,"Brian Glasser v. Timothy Blixseth, et al",2014-08-05,"Pasadena, CA",0,0,Bankruptcy,District Court,Alex Kozinski,Richard A. Paez,Marsha S. Berzon,1,1,1,1,2
+13,10-56201,Ashley Lowe v. Deborah K. Johnson,2014-08-06,"Pasadena, CA",0,0,Habeas,District Court,Stephen Reinhardt,Kim McLane Wardlaw,Consuelo M. Callahan,2,2,1,1,2
+14,10-56466,USA v. William McCray,2014-08-06,"Pasadena, CA",0,0,Habeas,District Court,Stephen Reinhardt,Kim McLane Wardlaw,Consuelo M. Callahan,2,2,1,1,2
+15,11-71307,"James Dimaya v. Eric Holder, Jr.",2014-08-06,"Pasadena, CA",0,1,Agency,Board of Immigration Appeals,Stephen Reinhardt,Kim McLane Wardlaw,Consuelo Callahan,2,2,1,1,2
+16,11-55873,"Brandon Armitage v. Kenneth Clark, et al",2014-08-07,"Pasadena, CA",0,0,Habeas,District Court,Kim McLane Wardlaw,Consuelo M. Callahan,"Milan D. Smith, Jr.",2,2,1,1,1
+17,12-50152,USA v. Edward Ferguson,2014-08-07,"Pasadena, CA",0,0,Criminal,District Court,Kim McLane Wardlaw,Consuelo M. Callahan,"Milan D. Smith, Jr.",2,2,1,1,1
+18,12-56404,"SEC v. Brookstreet Securities Corp., et al",2014-08-07,"Pasadena, CA",0,0,Civil,District Court,Kim McLane Wardlaw,Consuelo M. Callahan,"Milan D. Smith, Jr.",2,2,1,1,1
+19,12-56690,"Reginald Smith v. County of Los Angeles, et al",2014-08-07,"Pasadena, CA",0,0,Civil,District Court,Kim McLane Wardlaw,Consuelo M. Callahan,"Milan D. Smith, Jr.",2,2,1,1,1
+20,09-73454,"Yongji Quan v. Eric Holder, Jr.",2014-08-08,"Pasadena, CA",0,0,Agency,Board of Immigration Appeals,Kim McLane Wardlaw,Consuelo M. Callahan,"Milan D. Smith, Jr.",2,2,1,1,1
+21,12-56405,Nuscience Corp v. Robert Henkel,2014-08-08,"Pasadena, CA",0,0,Civil,District Court,Kim McLane Wardlaw,Consuelo M. Callahan,"Milan D. Smith, Jr.",2,2,1,1,1
+22,13-50132,USA v. Pablo Palacios-Gomez,2014-08-08,"Pasadena, CA",0,0,Criminal,District Court,Kim McLane Wardlaw,Consuelo M. Callahan,"Milan D. Smith, Jr.",2,2,1,1,1
+23,13-10452,USA v. German Acosta-Salinas,2014-08-11,"San Francisco, CA",0,0,Criminal,District Court,Barry G. Silverman,Richard R. Clifton,Derrick Kahala Watson,0,1,0,1,2
+24,14-15139,"City of San Jose, et al v. Ofc of the Commr of Baseball, et al",2014-08-12,"San Francisco, CA",0,1,Civil,District Court,Alex Kozinski,Barry G. Silverman,Richard R. Clifton,0,0,0,0,1
+25,12-36034,"Shell Gulf of Mexico, et al v. Alaska Wilderness League, et al",2014-08-13,"Anchorage, AK",1,0,Civil,District Court,Jerome Farris,Dorothy W. Nelson,Jacqueline H. Nguyen,2,2,1,1,3
+26,13-35709,"Alaska Community Action on Tox, et al v. Aurora Energy Services, LLC, et al",2014-08-13,"Anchorage, AK",1,1,Civil,District Court,Jerome Farris,Dorothy W. Nelson,Jacqueline H. Nguyen,2,2,1,1,3
+27,13-35866,"Alaska Wilderness League, et al v. Sally Jewell, et al",2014-08-13,"Anchorage, AK",1,1,Civil,District Court,Jerome Farris,Dorothy W. Nelson,Jacqueline H. Nguyen,2,2,1,1,3
+28,12-16448,Marcus May v. AT&T Umbrella Benefit Plan #1,2014-08-13,"San Francisco, CA",0,0,Civil,District Court,Alex Kozinski,M. Margaret McKeown,Richard R. Clifton,1,0,1,0,1
+29,13-17339,Elaine Murphy v. William Sloan,2014-08-13,"San Francisco, CA",0,1,Civil,District Court,Alex Kozinski,M. Margaret McKeown,Richard R. Clifton,1,0,1,0,1
+30,13-70162,"Jonathan Reyes v. Eric Holder, Jr.",2014-08-13,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,Alex Kozinski,M. Margaret McKeown,Richard R. Clifton,1,0,1,0,1
+31,12-35526,USA v. Dennis Suesue,2014-08-14,"Anchorage, AK",1,0,Habeas,District Court,Jerome Farris,Dorothy W. Nelson,Jacqueline H. Nguyen,2,2,1,1,3
+32,12-35852,"Fredilito Tumbaga, et al v. USA",2014-08-14,"Anchorage, AK",1,0,Civil,District Court,Jerome Farris,Dorothy W. Nelson,Jacqueline H. Nguyen,2,2,1,1,3
+33,13-35115,"Attorneys Liability Protection v. Ingaldson Fitzgerald, PC",2014-08-14,"Anchorage, AK",1,1,Civil,District Court,Jerome Farris,Dorothy W. Nelson,Jacqueline H. Nguyen,2,2,1,1,3
+34,12-16311,"Marshall Field v. American Mortgage Express, et al",2014-08-14,"San Francisco, CA",0,0,Civil,District Court,A. Wallace Tashima,M. Margaret McKeown,Richard R. Clifton,1,1,1,1,2
+35,13-10143,USA v. Suibin Zhang,2014-08-14,"San Francisco, CA",0,0,Criminal,District Court,A. Wallace Tashima,M. Margaret McKeown,Richard R. Clifton,1,1,1,1,2
+36,12-16256,Wendy Collier v. Reliastar Life Insurance,2014-08-15,"San Francisco, CA",0,0,Civil,District Court,M. Margaret McKeown,Richard R. Clifton,David A. Ezra,1,0,1,0,1
+37,13-30125,USA v. Kevin Sawyer,2014-08-25,"Seattle, WA",0,0,Criminal,District Court,John T. Noonan,Michael Daly Hawkins,Morgan Christen,1,0,1,0,2
+38,13-30144,USA v. James Tafelmeyer,2014-08-25,"Seattle, WA",0,0,Criminal,District Court,John T. Noonan,Michael Daly Hawkins,Morgan Christen,1,0,1,0,2
+39,13-30245,USA v. Rafael Ramirez-Macias,2014-08-25,"Seattle, WA",0,0,Criminal,District Court,John T. Noonan,Michael Daly Hawkins,Morgan Christen,1,0,1,0,2
+40,11-57154,Richard Cox v. Leland McEwen,2014-08-26,"Pasadena, CA",0,0,Habeas,District Court,Diarmuid F. O’Scannlain,Johnnie B. Rawlinson,Sharon L. Gleason,2,1,1,1,2
+41,13-50290,USA v. Cesar Pulido-Estrada,2014-08-26,"Pasadena, CA",0,0,Criminal,District Court,Diarmuid F. O’Scannlain,Johnnie B. Rawlinson,Sharon L. Gleason,2,1,1,1,2
+42,12-35801,"Shane Abbott v. BOP, et al",2014-08-26,"Seattle, WA",0,1,Habeas,District Court,Kim McLane Wardlaw,Ronald M. Gould,Morgan Christen,2,1,1,1,3
+43,13-30212,USA v. Byron Prince,2014-08-26,"Seattle, WA",0,1,Criminal,District Court,Kim McLane Wardlaw,Ronald M. Gould,Morgan Christen,2,1,1,1,3
+44,13-30247,USA v. Michael Backlund,2014-08-26,"Seattle, WA",0,0,Criminal,District Court,Kim McLane Wardlaw,Ronald M. Gould,Morgan Christen,2,1,1,1,3
+45,13-35313,"William White, Jr. v. Carolyn Colvin",2014-08-26,"Seattle, WA",0,0,Civil,District Court,Kim McLane Wardlaw,Ronald M. Gould,Morgan Christen,2,1,1,1,3
+46,13-35319,Joshua Rogal v. Carolyn Colvin,2014-08-26,"Seattle, WA",0,0,Civil,District Court,Kim McLane Wardlaw,Ronald M. Gould,Morgan Christen,2,1,1,1,3
+47,12-10579,USA v. Melvin Diaz,2014-08-27,"Hagatna, Guam",1,0,Criminal,District Court,Mary M. Schroeder,Alex Kozinski,N. Randy Smith,1,0,1,0,1
+48,13-17005,"Guam Industrial Services, et al v. Zurich American Insurance Co., et al",2014-08-27,"Hagatna, Guam",0,1,Civil,District Court,Mary M. Schroeder,Alex Kozinski,N. Randy Smith,1,0,1,0,1
+49,10-71973,"Yufeng Tao v. Eric Holder, Jr.",2014-08-27,"Pasadena, CA",0,0,Agency,Board of Immigration Appeals,Diarmuid F. O’Scannlain,Johnnie B. Rawlinson,Jed S. Rakoff,1,1,1,1,2
+50,11-56181,Nathaniel Flowers v. Scott McEwen,2014-08-27,"Pasadena, CA",0,0,Habeas,District Court,Diarmuid F. O’Scannlain,Johnnie B. Rawlinson,Jed S. Rakoff,1,1,1,1,2
+51,12-56661,"Michael Williams v. Securitas Security Services, et al",2014-08-27,"Pasadena, CA",0,0,Civil,District Court,Diarmuid F. O’Scannlain,Johnnie B. Rawlinson,Jed S. Rakoff,1,1,1,1,2
+52,12-56678,St. Vincent Medical Center v. Mega Life and Health Insurance,2014-08-27,"Pasadena, CA",0,0,Civil,District Court,Diarmuid F. O’Scannlain,Johnnie B. Rawlinson,Jed S. Rakoff,1,1,1,1,2
+53,14-50008,USA v. Enoch Montaque,2014-08-27,"Pasadena, CA",0,0,Criminal,District Court,Diarmuid F. O’Scannlain,Johnnie B. Rawlinson,Jed S. Rakoff,1,1,1,1,2
+54,13-35079,William Blackford v. Oregon Board of Parole,2014-08-27,"Seattle, WA",0,0,Habeas,District Court,John T. Noonan,Susan P. Graber,Morgan Christen,2,0,1,0,2
+55,11-56949,Freddy Curiel v. Amy Miller,2014-08-28,"Pasadena, CA",0,1,Habeas,Other,Diarmuid F. O’Scannlain,Johnnie B. Rawlinson,Jay S. Bybee,1,1,1,1,1
+56,12-56689,Ines Ibrahim v. Bayer Corp Disability Plan,2014-08-28,"Pasadena, CA",0,0,Civil,District Court,Diarmuid F. O’Scannlain,Johnnie B. Rawlinson,Jay S. Bybee,1,1,1,1,1
+57,12-56737,Bank of Manhattan v. FDIC,2014-08-28,"Pasadena, CA",0,1,Civil,District Court,Diarmuid F. O’Scannlain,Johnnie B. Rawlinson,Jay S. Bybee,1,1,1,1,1
+58,13-30297,USA v. Douglas Crooked Arm,2014-08-29,"Seattle, WA",0,1,Criminal,District Court,John T. Noonan,Michael Daly Hawkins,Ronald M. Gould,0,0,0,0,2
+59,13-30334,"USA v. Francisco Robledo, Jr.",2014-08-29,"Seattle, WA",0,0,Criminal,District Court,John T. Noonan,Michael Daly Hawkins,Ronald M. Gould,0,0,0,0,2
+60,13-35416,Scentsy v. Harmony Brands,2014-08-29,"Seattle, WA",0,0,Civil,District Court,John T. Noonan,Michael Daly Hawkins,Ronald M. Gould,0,0,0,0,2
+61,12-17668,"Beverly Sevcik, et al v. Brian Sandoval, et al",2014-09-08,"San Francisco, CA",1,1,Civil,District Court,Stephen Reinhardt,Ronald M. Gould,Marsha S. Berzon,1,0,1,0,3
+62,13-10146,USA v. Rafiq Brooks,2014-09-08,"San Francisco, CA",0,1,Criminal,District Court,Mary M. Schroeder,John B. Owens,Michelle T. Friedland,2,0,1,0,3
+63,13-16959,"Titaness Light Shop v. Sunlight Supply, Inc., et al",2014-09-08,"San Francisco, CA",0,0,Civil,District Court,Mary M. Schroeder,John B. Owens,Michelle T. Friedland,2,0,1,0,3
+64,13-70903,"Fermin Mejia Hernandez v. Eric Holder, Jr.",2014-09-08,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,Mary M. Schroeder,John B. Owens,Michelle T. Friedland,2,0,1,0,3
+65,14-15713,Cornele Overstreet v. Gunderson Rail Services,2014-09-08,"San Francisco, CA",0,0,Civil,District Court,Carlos T. Bea,Sandra S. Ikuta,Andrew D. Hurwitz,1,1,1,1,1
+66,14-35420,"Susan Latta, et al v. C. Otter, et al",2014-09-08,"San Francisco, CA",1,1,Civil,District Court,Stephen Reinhardt,Ronald M. Gould,Marsha S. Berzon,1,0,1,0,3
+67,11-17911,"J. Wilkerson v. B. Wheeler, et al",2014-09-09,"San Francisco, CA",1,1,Prisoner,District Court,Stephen Reinhardt,Ronald M. Gould,Marsha S. Berzon,1,0,1,0,3
+68,12-15682,Daniil Zhuk v. Mike McDonald,2014-09-09,"San Francisco, CA",0,0,Habeas,District Court,J. Clifford Wallace,Mary M. Schroeder,John B. Owens,1,0,1,0,2
+69,12-16307,"Danny Fontana v. Frank Chavez, et al",2014-09-09,"San Francisco, CA",1,0,Habeas,District Court,Stephen Reinhardt,Ronald M. Gould,Marsha S. Berzon,1,0,1,0,3
+70,12-17683,Pao Lo v. A. Kane,2014-09-09,"San Francisco, CA",0,0,Habeas,District Court,Carlos T. Bea,Sandra S. Ikuta,Andrew D. Hurwitz,1,1,1,1,1
+71,13-10377,USA v. Indalecio Castro-Ponce,2014-09-09,"San Francisco, CA",1,1,Criminal,Other,Stephen Reinhardt,Ronald M. Gould,Marsha S. Berzon,1,0,1,0,3
+72,09-73764,"Seema Gundu v. Eric Holder, Jr.",2014-09-10,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,Mary M. Schroeder,John B. Owens,Michelle T. Friedland,2,0,1,0,3
+73,12-16228,Michael Curley v. City of North Las Vegas,2014-09-10,"San Francisco, CA",0,1,Civil,District Court,Mary M. Schroeder,John B. Owens,Michelle T. Friedland,2,0,1,0,3
+74,12-99005,Terry Bemore v. Kevin Chappell,2014-09-10,"San Francisco, CA",1,1,Prisoner death penalty,Other,Stephen Reinhardt,Ronald M. Gould,Marsha S. Berzon,1,0,1,0,3
+75,13-10384,USA v. Ronald McGregor,2014-09-10,"San Francisco, CA",0,0,Criminal,District Court,Mary M. Schroeder,John B. Owens,Michelle T. Friedland,2,0,1,0,3
+76,13-10563,USA v. Michael Martinez,2014-09-10,"San Francisco, CA",0,1,Criminal,District Court,Mary M. Schroeder,John B. Owens,Michelle T. Friedland,2,0,1,0,3
+77,10-70969,"Jiovani Cerde Reyes v. Eric Holder, Jr.",2014-09-11,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,J. Clifford Wallace,Mary M. Schroeder,William A. Fletcher,1,0,1,0,2
+78,11-70325,"Aleksandr Khavrenko v. Eric Holder, Jr.",2014-09-11,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,J. Clifford Wallace,Mary M. Schroeder,William A. Fletcher,1,0,1,0,2
+79,12-15461,Larry Chatman v. Rick Hill,2014-09-11,"San Francisco, CA",0,0,Habeas,District Court,J. Clifford Wallace,Mary M. Schroeder,William A. Fletcher,1,0,1,0,2
+80,12-15470,"Matthew Lindner v. Evenflo Company, et al",2014-09-11,"San Francisco, CA",0,0,Civil,District Court,Carlos T. Bea,Sandra S. Ikuta,Andrew D. Hurwitz,1,1,1,1,1
+81,12-15969,"Mark Munns, et al v. John F. Kerry, et al",2014-09-11,"San Francisco, CA",1,1,Civil,District Court,Stephen Reinhardt,Raymond C. Fisher,Marsha S. Berzon,1,0,1,0,3
+82,12-17503,Paul Zapata v. Rodolfo Vasquez,2014-09-11,"San Francisco, CA",1,1,Habeas,District Court,Stephen Reinhardt,Raymond C. Fisher,Marsha S. Berzon,1,0,1,0,3
+83,13-70756,"Felipe Espino-Castillo v. Eric Holder, Jr.",2014-09-11,"San Francisco, CA",0,1,Agency,Board of Immigration Appeals,J. Clifford Wallace,Mary M. Schroeder,William A. Fletcher,1,0,1,0,2
+84,09-73798,"Tarlock Singh v. Eric Holder, Jr.",2014-09-12,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,Raymond C. Fisher,Marsha S. Berzon,Morgan Christen,2,0,1,0,3
+85,12-16384,"James Brady, et al v. Deloitte & Touche",2014-09-12,"San Francisco, CA",0,0,Civil,District Court,Carlos T. Bea,Sandra S. Ikuta,Andrew D. Hurwitz,1,1,1,1,1
+86,13-10456,USA v. Deane Young,2014-09-12,"San Francisco, CA",0,0,Criminal,District Court,Mary M. Schroeder,William A. Fletcher,Gonzalo P. Curiel,1,1,1,1,3
+87,13-10461,USA v. Jerome Owings,2014-09-12,"San Francisco, CA",0,0,Criminal,District Court,Raymond C. Fisher,Marsha S. Berzon,Morgan Christen,2,0,1,0,3
+88,13-16803,"Jose Anguiano-Hernandez v. USA, et al",2014-09-12,"San Francisco, CA",0,0,Habeas,District Court,Raymond C. Fisher,Marsha S. Berzon,Morgan Christen,2,0,1,0,3
+89,12-15144,"San Luis & Delta-Mendota Water, et al v. Pacific Coast Federation etc., et al",2014-09-15,"San Francisco, CA",1,1,Civil,District Court,Richard C. Tallman,Johnnie B. Rawlinson,Thomas O. Rice,1,1,1,1,3
+90,09-72984,"Santiago Torres-Hernandez v. Eric Holder, Jr.",2014-09-16,"San Francisco, CA",1,0,Agency,Board of Immigration Appeals,Stephen Reinhardt,Morgan Christen,John W. Sedwick,1,0,1,0,2
+92,10-72594,"Ravinder Arora, et al v. Eric Holder, Jr.",2014-09-16,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,Andrew J. Kleinfeld,Jacqueline H. Nguyen,Paul J. Watford,1,2,1,1,2
+93,11-50230,USA v. Kelechi Ajoku,2014-09-16,"San Francisco, CA",0,0,Criminal,District Court,Alfred T. Goodwin,Michael Daly Hawkins,Kim McLane Wardlaw,1,1,1,1,2
+94,12-70111,W.D. Manor Mechanical Contract v. NLRB,2014-09-16,"San Francisco, CA",0,0,Agency,Other,Arthur Lawrence Alarcon,Marsha Siegel Berzon,Raymond C. Fisher,1,1,1,1,3
+95,12-70516,"Rock-Tenn Services, Inc. v. NLRB",2014-09-16,"San Francisco, CA",0,0,Agency,Other,Raymond C. Fisher,Marsha S. Berzon,Andrew D. Hurwitz,1,0,1,0,3
+97,13-35443,"Gerald Pizzuto, Jr. v. Al Ramirez",2014-09-17,"San Francisco, CA",0,1,Prisoner death penalty,District Court,Raymond C. Fisher,Ronald M. Gould,Johnnie B. Rawlinson,1,1,1,1,3
+100,11-55649,Jim Davis v. Larry Smalls,2014-10-06,"Pasadena, CA",0,0,Prisoner,District Court,David M. Ebel,Andrew J. Kleinfeld,Susan P. Graber,1,0,1,0,1
+101,12-56674,"Joshua Ramsey, et al v. NAMM, et al",2014-10-06,"Pasadena, CA",0,1,Civil,District Court,Harry Pregerson,Richard C. Tallman,Carlos T. Bea,0,1,0,1,2
+102,13-50352,USA v. Michael Lux,2014-10-06,"Pasadena, CA",0,0,Criminal,District Court,David M. Ebel,Andrew J. Kleinfeld,Susan P. Graber,1,0,1,0,1
+103,11-70739,"Gloria Ibarra-Hernandez v. Eric Holder, Jr.",2014-10-06,"Phoenix, AZ",1,1,Agency,Board of Immigration Appeals,Dorothy W. Nelson,Barry G. Silverman,"Milan D. Smith, Jr.",1,0,1,0,2
+104,12-70422,"Cesar Munoz-Ruvalcaba v. Eric Holder, Jr.",2014-10-06,"Phoenix, AZ",1,0,Agency,Board of Immigration Appeals,Dorothy W. Nelson,Barry G. Silverman,"Milan D. Smith, Jr.",1,0,1,0,2
+105,13-16204,Lori LeClair v. Carolyn Colvin,2014-10-06,"Phoenix, AZ",1,0,Civil,District Court,Dorothy W. Nelson,Barry G. Silverman,"Milan D. Smith, Jr.",1,0,1,0,2
+106,13-17082,"NAAMJP, et al v. Rebecca Berch, et al",2014-10-06,"Phoenix, AZ",1,1,Civil,District Court,Dorothy W. Nelson,Barry G. Silverman,"Milan D. Smith, Jr.",1,0,1,0,2
+107,09-16951,"Garrick Harrington v. A. Scribner, et al",2014-10-06,"San Francisco, CA",1,1,Prisoner,District Court,Sidney R. Thomas,Diarmuid F. O’Scannlain,M. Margaret McKeown,1,0,1,0,2
+108,09-73955,"Jinhu Zhao v. Eric Holder, Jr.",2014-10-06,"San Francisco, CA",1,0,Agency,Board of Immigration Appeals,Diarmuid F. O’Scannlain,Sidney R. Thomas,M. Margaret McKeown,1,0,1,0,2
+109,10-16365,"Steven Hypolite v. CDC, et al",2014-10-06,"San Francisco, CA",1,0,Prisoner,District Court,Diarmuid F. O’Scannlain,Sidney R. Thomas,M. Margaret McKeown,1,0,1,0,2
+110,11-70612,"Harjinder Singh v. Eric Holder, Jr.",2014-10-06,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,Kim McLane Wardlaw,William A. Fletcher,Paul J. Watford,1,2,1,1,3
+111,12-10454,USA v. Denard Neal,2014-10-06,"San Francisco, CA",0,1,Criminal,District Court,Sandra S. Ikuta,N. Randy Smith,Mary H. Murguia,2,1,1,1,1
+112,12-16935,Damous Nettles v. Randy Grounds,2014-10-06,"San Francisco, CA",0,1,Habeas,Other,Sandra S. Ikuta,N. Randy Smith,Mary H. Murguia,2,1,1,1,1
+113,13-15050,"Matta Santos v. K. Holland, et al",2014-10-06,"San Francisco, CA",0,1,Habeas,Other,Sandra S. Ikuta,N. Randy Smith,Mary H. Murguia,2,1,1,1,1
+114,13-15311,Brian Randell v. Thomas Carey,2014-10-06,"San Francisco, CA",0,0,Habeas,District Court,Kim McLane Wardlaw,William A. Fletcher,Paul J. Watford,1,2,1,1,3
+115,13-16154,Anthony Martinez v. James Yates,2014-10-06,"San Francisco, CA",1,0,Habeas,District Court,Diarmuid F. O’Scannlain,Sidney R. Thomas,M. Margaret McKeown,1,0,1,0,2
+116,13-35403,Keamia Powell v. Herbert Slemp,2014-10-06,"Seattle, WA",1,0,Civil,District Court,Richard A. Paez,Jay S. Bybee,Consuelo M. Callahan,1,2,1,1,1
+117,13-15071,F. K. v. EDU-HI,2014-10-07,"Honolulu, HI",0,0,Civil,District Court,A. Wallace Tashima,Johnnie B. Rawlinson,Richard R. Clifton,1,2,1,1,2
+118,13-15256,"Terrance Cabalce, et al v. VSE Corp., et al",2014-10-07,"Honolulu, HI",1,1,Civil,District Court,A. Wallace Tashima,Johnnie B. Rawlinson,Richard R. Clifton,1,2,1,1,2
+119,13-15818,"Terence Ignacio v. County of Hawaii Police Dept., et al",2014-10-07,"Honolulu, HI",1,0,Civil,District Court,A. Wallace Tashima,Johnnie B. Rawlinson,Richard R. Clifton,1,2,1,1,2
+120,13-16020,"in re: Mano-Y&M, Ltd. v. Dane Field",2014-10-07,"Honolulu, HI",1,1,Bankruptcy,District Court,A. Wallace Tashima,Johnnie B. Rawlinson,Richard R. Clifton,1,2,1,1,2
+121,12-55231,"Francisco Ramirez, Jr. v. Pat Vasques",2014-10-07,"Pasadena, CA",0,0,Habeas,District Court,Michael Daly Hawkins,Susan P. Graber,John W. Sedwick,1,0,1,0,2
+122,12-55389,"Security Service Federal Credi v. First American Title Company, et al",2014-10-07,"Pasadena, CA",1,0,Civil,District Court,Michael Daly Hawkins,Susan P. Graber,John W. Sedwick,1,0,1,0,2
+123,12-56937,Rose Johansen v. American General Life Ins. Co.,2014-10-07,"Pasadena, CA",1,0,Civil,District Court,Michael Daly Hawkins,Susan P. Graber,John W. Sedwick,1,0,1,0,2
+124,13-50096,USA v. Johannes Vermaak,2014-10-07,"Pasadena, CA",0,0,Criminal,District Court,Richard C. Tallman,Carlos T. Bea,Michelle T. Friedland,1,1,1,1,2
+125,13-56410,USA v. Colin Nathanson,2014-10-07,"Pasadena, CA",0,0,Habeas,District Court,Richard C. Tallman,Carlos T. Bea,Michelle T. Friedland,1,1,1,1,2
+126,12-73381,"Edgar Leal v. Eric Holder, Jr.",2014-10-07,"Phoenix, AZ",1,1,Agency,Board of Immigration Appeals,Dorothy W. Nelson,Barry G. Silverman,"Milan D. Smith, Jr.",1,0,1,0,2
+127,13-35343,Kirk Williams v. Mark Nooth,2014-10-07,"Portland, OR",1,0,Habeas,District Court,Alex Kozinski,Ferdinand F. Fernandez,Raymond C. Fisher,0,1,0,1,1
+128,09-73867,"John Coquico v. Eric Holder, Jr.",2014-10-07,"San Francisco, CA",1,1,Agency,Board of Immigration Appeals,Sidney R. Thomas,Diarmuid F. O’Scannlain,M. Margaret McKeown,1,0,1,0,2
+129,12-15029,Logan Volpicelli v. USA,2014-10-07,"San Francisco, CA",0,1,Civil,District Court,William A. Fletcher,Paul J. Watford,Kevin Thomas Duffy,0,1,0,1,2
+130,12-16516,"Michael Chess v. J. Dovey, et al",2014-10-07,"San Francisco, CA",0,1,Prisoner,District Court,William A. Fletcher,Paul J. Watford,Kevin Thomas Duffy,0,1,0,1,2
+131,12-16561,Curtis Scott v. Raul Lopez,2014-10-07,"San Francisco, CA",0,0,Habeas,District Court,William A. Fletcher,Paul J. Watford,Kevin Thomas Duffy,0,1,0,1,2
+132,12-16629,James L. Turkle Trust v. Wells Fargo & Co.,2014-10-07,"San Francisco, CA",0,0,Civil,District Court,William A. Fletcher,Paul J. Watford,Kevin Thomas Duffy,0,1,0,1,2
+133,12-16675,James Herron v. Carolyn W. Colvin,2014-10-07,"San Francisco, CA",0,0,Civil,District Court,Sandra S. Ikuta,N. Randy Smith,Mary H. Murguia,2,1,1,1,1
+134,12-16718,"Edvard Eshagh v. The Terminix Int'l Co., et al",2014-10-07,"San Francisco, CA",1,0,Civil,District Court,Sidney R. Thomas,Diarmuid F. O’Scannlain,M. Margaret McKeown,1,0,1,0,2
+135,13-15564,"Lawrence Schwiger v. Jack Palmer, et al",2014-10-07,"San Francisco, CA",1,0,Habeas,District Court,Diarmuid F. O’Scannlain,Sidney R. Thomas,M. Margaret McKeown,1,0,1,0,2
+136,13-30012,USA v. Steven McCracken,2014-10-07,"Seattle, WA",1,0,Criminal,District Court,Richard A. Paez,Jay S. Bybee,Consuelo M. Callahan,1,2,1,1,1
+137,13-35078,"County of Shoshone, Idaho v. USA, et al",2014-10-07,"Seattle, WA",1,0,Civil,District Court,Richard A. Paez,Jay S. Bybee,Consuelo M. Callahan,1,2,1,1,1
+138,13-35650,Hoyt Crace v. Robert Herzog,2014-10-07,"Seattle, WA",1,1,Habeas,District Court,Richard A. Paez,Jay S. Bybee,Consuelo M. Callahan,1,2,1,1,1
+139,08-75177,Mingzi Jin v. Eric H. Holder Jr.,2014-10-08,"Pasadena, CA",1,0,Agency,Board of Immigration Appeals,David M. Ebel,Andrew J. Kleinfeld,Susan P. Graber,1,0,1,0,1
+140,11-57177,Juan Ortega v. Fernando Gonzalez,2014-10-08,"Pasadena, CA",1,0,Habeas,District Court,David M. Ebel,Andrew J. Kleinfeld,Susan P. Graber,1,0,1,0,1
+141,12-55908,"Essie Simpson, III v. John Marshall",2014-10-08,"Pasadena, CA",0,0,Habeas,Other,Harry Pregerson,Richard C. Tallman,Carlos T. Bea,0,1,0,1,2
+142,12-56230,Shawn Khalifa v. Brenda Cash,2014-10-08,"Pasadena, CA",0,0,Habeas,District Court,Harry Pregerson,Richard C. Tallman,Carlos T. Bea,0,1,0,1,2
+143,12-56289,"Travelers Property Casualty Co, et al v. KB Home Coastal, et al",2014-10-08,"Pasadena, CA",0,0,Civil,Other,Richard C. Tallman,Carlos T. Bea,John B. Owens,0,1,0,1,2
+144,13-50145,USA v. Miguel Quevedo-Cordero,2014-10-08,"Pasadena, CA",1,0,Criminal,District Court,David M. Ebel,Andrew J. Kleinfeld,Susan P. Graber,1,0,1,0,1
+145,13-50306,USA v. Efrain Huitron-Rocha,2014-10-08,"Pasadena, CA",1,1,Criminal,District Court,David M. Ebel,Andrew J. Kleinfeld,Susan P. Graber,1,0,1,0,1
+146,12-16634,"Sunita Patel v. Maricopa County, et al",2014-10-08,"Phoenix, AZ",1,0,Civil,District Court,Dorothy W. Nelson,Barry G. Silverman,"Milan D. Smith, Jr.",1,0,1,0,2
+147,13-10464,USA v. Marlon Moore,2014-10-08,"Phoenix, AZ",1,1,Criminal,Other,Dorothy W. Nelson,Barry G. Silverman,"Milan D. Smith, Jr.",1,0,1,0,2
+148,12-73724,"Christine Lumeno v. Eric Holder, Jr.",2014-10-08,"Portland, OR",1,0,Agency,Board of Immigration Appeals,Alex Kozinski,Raymond C. Fisher,Andre M. Davis,0,1,0,1,2
+149,13-35050,"Kimerie Larmanger v. Kaiser Foundation Health Plan, et al",2014-10-08,"Portland, OR",1,0,Civil,District Court,Alex Kozinski,Raymond C. Fisher,Andre M. Davis,0,1,0,1,2
+150,13-35163,CHMM v. Freeman Marine Equipment,2014-10-08,"Portland, OR",1,1,Civil,District Court,Alex Kozinski,Raymond C. Fisher,Andre M. Davis,0,1,0,1,2
+151,10-73882,"Bayasgalan Tserenochir, et al v. Eric Holder, Jr.",2014-10-08,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,William A. Fletcher,Paul J. Watford,Kevin Thomas Duffy,0,1,0,1,2
+152,11-15189,"in re: William Brandt v. NVIDIA Corporation, et al",2014-10-08,"San Francisco, CA",1,0,Bankruptcy,District Court,Sidney R. Thomas,M. Margaret McKeown,William A. Fletcher,1,0,1,0,3
+153,12-15878,David Maddox v. A. Battle,2014-10-08,"San Francisco, CA",1,0,Prisoner,District Court,Diarmuid F. O’Scannlain,Sidney R. Thomas,M. Margaret McKeown,1,0,1,0,2
+154,12-16832,ASARCO v. Celanese Chemical Co.,2014-10-08,"San Francisco, CA",0,1,Civil,District Court,William A. Fletcher,Paul J. Watford,Kevin Thomas Duffy,0,1,0,1,2
+155,12-16913,"Simon Cheffins, et al v. Michael Stewart",2014-10-08,"San Francisco, CA",1,1,Civil,District Court,Sidney R. Thomas,Diarmuid F. O’Scannlain,M. Margaret McKeown,1,0,1,0,2
+156,12-16916,"Conservation Congress, et al v. Nancy Finley, et al",2014-10-08,"San Francisco, CA",1,1,Civil,District Court,Sidney R. Thomas,Diarmuid F. O’Scannlain,M. Margaret McKeown,1,0,1,0,2
+157,13-10650,USA v. Gerriell Talmore,2014-10-08,"San Francisco, CA",0,0,Criminal,District Court,William A. Fletcher,Paul J. Watford,Kevin Thomas Duffy,0,1,0,1,2
+158,13-16195,"Veronica Gutierrez, et al v. Wells Fargo Bank",2014-10-08,"San Francisco, CA",1,0,Civil,District Court,Sidney R. Thomas,M. Margaret McKeown,William A. Fletcher,1,0,1,0,3
+159,13-35655,"City of Spokane v. Federal National Mortgage Assn, et al",2014-10-08,"Seattle, WA",1,1,Civil,District Court,Richard A. Paez,Jay S. Bybee,Consuelo M. Callahan,1,2,1,1,1
+161,12-16268,"Isabella Nunes-Baptista v. WFM Hawaii, et al",2014-10-08,"U. of Hawaii, Manoa",1,0,Civil,District Court,A. Wallace Tashima,Johnnie B. Rawlinson,Richard R. Clifton,1,2,1,1,2
+162,13-15071,F. K. v. EDU-HI,2014-10-09,"Honolulu, HI",1,0,Civil,District Court,A. Wallace Tashima,Johnnie B. Rawlinson,Richard R. Clifton,1,2,1,1,2
+163,13-15486,"Sam K., et al v. EDU-HI",2014-10-09,"Honolulu, HI",1,1,Civil,District Court,A. Wallace Tashima,Johnnie B. Rawlinson,Richard R. Clifton,1,2,1,1,2
+164,13-16566,Minto Minto v. Ramon Mafnas,2014-10-09,"Honolulu, HI",1,0,Habeas,District Court,A. Wallace Tashima,Johnnie B. Rawlinson,Richard R. Clifton,1,2,1,1,2
+165,13-70295,"Etumai Mtoched v. Eric Holder, Jr.",2014-10-09,"Honolulu, HI",1,1,Agency,Board of Immigration Appeals,A. Wallace Tashima,Johnnie B. Rawlinson,Richard R. Clifton,1,2,1,1,2
+166,11-70500,"Maurizio Crippa v. Eric Holder, Jr.",2014-10-09,"Pasadena, CA",1,0,Agency,Other,Michael Daly Hawkins,Susan P. Graber,John W. Sedwick,1,0,1,0,2
+167,12-56733,"Stan Lee Media v. Stan Lee, et al",2014-10-09,"Pasadena, CA",1,0,Civil,District Court,Michael Daly Hawkins,Susan P. Graber,John W. Sedwick,1,0,1,0,2
+168,13-35284,Crow Tribal Housing Authority v. USHUD,2014-10-09,"Portland, OR",1,1,Civil,District Court,Raymond C. Fisher,Morgan Christen,Jacqueline H. Nguyen,2,1,1,1,3
+169,13-35689,Robert Bray v. Guy Hall,2014-10-09,"Portland, OR",1,0,Habeas,District Court,Raymond C. Fisher,Morgan Christen,Jacqueline H. Nguyen,2,1,1,1,3
+170,12-16539,"Cloverdale Rancheria etc., et al v. Kenneth Salazar, et al",2014-10-09,"San Francisco, CA",0,0,Civil,District Court,William A. Fletcher,Paul J. Watford,Kevin Thomas Duffy,0,1,0,1,2
+171,12-16665,Fairfield-Suisun USD v. EDU-CA,2014-10-09,"San Francisco, CA",0,1,Civil,District Court,William A. Fletcher,Paul J. Watford,Kevin Thomas Duffy,0,1,0,1,2
+172,12-16773,Amco Insurance Company v. Eureka Oxygen Company,2014-10-09,"San Francisco, CA",0,0,Civil,District Court,Sandra S. Ikuta,N. Randy Smith,Mary H. Murguia,2,1,1,1,1
+173,12-16818,Yolo Cty Office of Education v. State of Cal. Dep't of Educ.,2014-10-09,"San Francisco, CA",0,1,Civil,District Court,William A. Fletcher,Paul J. Watford,Kevin Thomas Duffy,0,1,0,1,2
+174,13-15565,Anthony Barron v. Mike Stainer,2014-10-09,"San Francisco, CA",0,0,Habeas,District Court,William A. Fletcher,Paul J. Watford,Kevin Thomas Duffy,0,1,0,1,2
+175,12-72309,"Swaraj Singh v. Eric Holder, Jr.",2014-10-09,"Seattle, WA",1,0,Agency,Board of Immigration Appeals,Richard A. Paez,Jay S. Bybee,Consuelo M. Callahan,1,2,1,1,1
+176,13-35370,"Eric Reiber, et al v. City of Pullman, et al",2014-10-09,"Seattle, WA",1,0,Civil,District Court,Richard A. Paez,Jay S. Bybee,Consuelo M. Callahan,1,2,1,1,1
+177,13-35418,"Leroy Lindquist, Jr. v. Carolyn W. Colvin",2014-10-09,"Seattle, WA",1,0,Civil,District Court,Richard A. Paez,Jay S. Bybee,Consuelo M. Callahan,1,2,1,1,1
+178,13-35726,James Alexander v. Maggie Miller-Stout,2014-10-09,"Seattle, WA",1,0,Habeas,District Court,Richard A. Paez,Jay S. Bybee,Consuelo M. Callahan,1,2,1,1,1
+179,12-50192,USA v. Gerald Wolfe,2014-10-10,"Pasadena, CA",0,0,Criminal,District Court,Andrew J. Kleinfeld,Susan P. Graber,John B. Owens,1,0,1,0,2
+180,12-56194,Kinzie Noordman v. James Tilton,2014-10-10,"Pasadena, CA",0,0,Habeas,District Court,Harry Pregerson,Richard C. Tallman,Carlos T. Bea,0,1,0,1,2
+181,13-35357,"Rob Handy, et al v. Lane County, et al",2014-10-10,"Portland, OR",1,0,Civil,District Court,Ronald M. Gould,Morgan B. Christen,Jacqueline H. Nguyen,2,1,1,1,3
+182,11-70333,"Mei Yu v. Eric Holder, Jr.",2014-10-10,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,"William C. Canby, Jr.",William A. Fletcher,Paul J. Watford,0,1,0,1,3
+183,12-16797,"WildEarth Guardians, et al v. Gina McCarthy",2014-10-10,"San Francisco, CA",0,1,Civil,District Court,"William C. Canby, Jr.",William A. Fletcher,Paul J. Watford,0,1,0,1,3
+184,12-70079,"Physicians for Social Responsi, et al v. USEPA",2014-10-22,"Pasadena, CA",0,0,Agency,Other,Sidney R. Thomas,Alex Kozinski,Ronald M. Gould,0,0,0,0,2
+185,12-72358,"CBE, et al v. EPA, et al",2014-10-22,"Pasadena, CA",0,0,Agency,Other,Sidney R. Thomas,Alex Kozinski,Ronald M. Gould,0,0,0,0,2
+186,13-70167,"Comm. for a Better Environment, et al v. USEPA, et al",2014-10-22,"Pasadena, CA",0,0,Agency,Other,Sidney R. Thomas,Alex Kozinski,Ronald M. Gould,0,0,0,0,2
+187,12-35266,"Institute of Cetacean Research, et al v. Sea Shepherd Conservation Soc., et al",2014-10-27,"Pasadena, CA",0,1,Civil,Other,Alex Kozinski,A. Wallace Tashima,"Milan D. Smith, Jr.",0,1,0,1,1
+188,09-71644,"Jose Munoz Godinez, et al v. Eric Holder, Jr.",2014-11-17,"Pasadena, CA",0,0,Agency,Board of Immigration Appeals,Mary M. Schroeder,Harry Pregerson,Jacqueline H. Nguyen,2,1,1,1,3
+189,10-57031,Eric Saldivar v. Greg Lewis,2014-11-17,"Pasadena, CA",0,0,Habeas,District Court,Andrew J. Kleinfeld,Kim McLane Wardlaw,Michael A. Ponsor,1,1,1,1,2
+190,11-55288,Amando Clavano v. P. D. Brazelton,2014-11-17,"Pasadena, CA",0,0,Habeas,District Court,Mary M. Schroeder,Harry Pregerson,Jacqueline H. Nguyen,2,1,1,1,3
+191,14-55113,"Safari Club Int'l, et al v. Lawrence Rudolph",2014-11-17,"Pasadena, CA",0,0,Civil,District Court,Andrew J. Kleinfeld,Kim McLane Wardlaw,Michael A. Ponsor,1,1,1,1,2
+192,12-35569,Craig Dawson v. Brian Belleque,2014-11-17,"Portland, OR",1,0,Habeas,District Court,Richard R. Clifton,"Milan D. Smith, Jr.",Andrew D. Hurwitz,0,0,0,0,1
+193,13-30171,USA v. Jack Sexton,2014-11-17,"Portland, OR",1,0,Criminal,District Court,Richard R. Clifton,"Milan D. Smith, Jr.",Andrew D. Hurwitz,0,0,0,0,1
+194,13-30233,"USA v. Christin Didier, et al.",2014-11-17,"Portland, OR",1,0,Criminal,District Court,Richard R. Clifton,"Milan D. Smith, Jr.",Andrew D. Hurwitz,0,0,0,0,1
+195,12-10171,USA v. Eve Mazzarella,2014-11-17,"San Francisco, CA",0,1,Criminal,Other,Ronald M. Gould,Paul J. Watford,Michelle T. Friedland,1,1,1,1,3
+196,12-15262,David Fuschak v. Gary Swarthout,2014-11-17,"San Francisco, CA",0,0,Habeas,District Court,Ronald M. Gould,Paul J. Watford,Michelle T. Friedland,1,1,1,1,3
+197,12-15669,"Denard Neal v. United States Penitentiary Atw, et al",2014-11-17,"San Francisco, CA",0,0,Habeas,District Court,"John T. Noonan, Jr.",Sandra S. Ikuta,Wiley Y. Daniel,1,1,1,1,1
+198,12-55030,"Ronald Taylor v. San Diego County, et al",2014-11-17,"San Francisco, CA",0,1,Habeas,District Court,Michael Daly Hawkins,Johnnie B. Rawlinson,Barbara M. G. Lynn,2,1,1,1,3
+199,13-10248,USA v. Anthony Boykin,2014-11-17,"San Francisco, CA",0,1,Criminal,District Court,Michael Daly Hawkins,Johnnie B. Rawlinson,Barbara M. G. Lynn,2,1,1,1,3
+200,14-15507,"Eagle Investors v. Bank of America, et al",2014-11-17,"San Francisco, CA",0,0,Civil,District Court,Ronald M. Gould,Paul J. Watford,Michelle T. Friedland,1,1,1,1,3
+202,12-50344,USA v. Rolando Ontiveros,2014-11-18,"Pasadena, CA",1,0,Criminal,District Court,Kim McLane Wardlaw,Richard A. Paez,Michael A. Ponsor,1,2,1,1,3
+203,12-55844,Kem Cote v. Darryl Adams,2014-11-18,"Pasadena, CA",0,0,Habeas,District Court,Mary M. Schroeder,Jacqueline H. Nguyen,Jack Zouhary,2,1,1,1,2
+204,12-56417,Carl Henry v. Frederick Haws,2014-11-18,"Pasadena, CA",0,0,Habeas,District Court,William A. Fletcher,Jay S. Bybee,Benjamin H. Settle,0,0,0,0,1
+205,13-50033,USA v. Arturo Esparza,2014-11-18,"Pasadena, CA",0,1,Criminal,District Court,Mary M. Schroeder,Jacqueline H. Nguyen,Jack Zouhary,2,1,1,1,2
+206,13-50125,USA v. Adam Gardenhire,2014-11-18,"Pasadena, CA",1,1,Criminal,District Court,Kim McLane Wardlaw,Richard A. Paez,Michael A. Ponsor,1,2,1,1,3
+207,13-50252,USA v. Cecilio Caicedo-Cuero,2014-11-18,"Pasadena, CA",0,0,Criminal,District Court,William A. Fletcher,Jay S. Bybee,Benjamin H. Settle,0,0,0,0,1
+208,13-56996,"Angelotti Chiropractic, et al v. Christine Baker, et al",2014-11-18,"Pasadena, CA",0,1,Civil,District Court,Mary M. Schroeder,Jacqueline H. Nguyen,Jack Zouhary,2,1,1,1,2
+209,13-35806,James Jones v. Steve Franke,2014-11-18,"Portland, OR",1,0,Habeas,District Court,Richard R. Clifton,"Milan D. Smith, Jr.",Andrew D. Hurwitz,0,0,0,0,1
+210,13-36124,"Kimberly Mitchell v. Postmaster General, USPS",2014-11-18,"Portland, OR",1,0,Civil,District Court,Richard R. Clifton,"Milan D. Smith, Jr.",Andrew D. Hurwitz,0,0,0,0,1
+211,14-35296,"K. W., et al v. Richard Armstrong, et al",2014-11-18,"Portland, OR",1,1,Civil,District Court,Richard R. Clifton,"Milan D. Smith, Jr.",Andrew D. Hurwitz,0,0,0,0,1
+212,10-73148,"Mohinder Singh v. Eric Holder, Jr.",2014-11-18,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,Marsha S. Berzon,Johnnie B. Rawlinson,Barbara M. G. Lynn,3,1,1,1,3
+213,12-16483,"Dimas O'Campo v. Chico Crossroads, et al",2014-11-18,"San Francisco, CA",0,0,Civil,Other,Marsha S. Berzon,Johnnie B. Rawlinson,Barbara M. G. Lynn,3,1,1,1,3
+214,12-16936,James Mitchel v. City of Santa Rosa,2014-11-18,"San Francisco, CA",1,0,Civil,District Court,Sidney R. Thomas,Stephen Reinhardt,Morgan Christen,1,0,1,0,3
+215,13-10147,USA v. Ronald Groves,2014-11-18,"San Francisco, CA",0,0,Criminal,District Court,Marsha S. Berzon,Johnnie B. Rawlinson,Barbara M. G. Lynn,3,1,1,1,3
+216,13-10274,USA v. Gary Roller,2014-11-18,"San Francisco, CA",1,0,Criminal,District Court,Stephen Reinhardt,Sidney R. Thomas,Morgan Christen,1,0,1,0,3
+217,13-10309,USA v. Randy Barker,2014-11-18,"San Francisco, CA",0,0,Criminal,District Court,Ferdinand F. Fernandez,Sandra S. Ikuta,Wiley Y. Daniel,1,2,1,1,1
+218,14-15694,John Lofton v. Verizon Wireless (VAW),2014-11-18,"San Francisco, CA",1,0,Civil,District Court,Sidney R. Thomas,Stephen Reinhardt,Morgan Christen,1,0,1,0,3
+219,11-56634,Francisco Olivares v. J. Soto,2014-11-19,"Pasadena, CA",1,0,Habeas,District Court,William A. Fletcher,Jay S. Bybee,James K. Singleton,0,0,0,0,1
+220,11-70601,"Artak Hayrapetyan v. Eric Holder, Jr.",2014-11-19,"Pasadena, CA",1,0,Agency,Board of Immigration Appeals,William A. Fletcher,Jay S. Bybee,James K. Singleton,0,0,0,0,1
+221,11-73620,"Godofredo Quintanilla Orellana v. Eric Holder, Jr.",2014-11-19,"Pasadena, CA",1,0,Agency,Board of Immigration Appeals,William A. Fletcher,Jay S. Bybee,James K. Singleton,0,0,0,0,1
+222,12-56515,Ronnie Fekrat v. USA,2014-11-19,"Pasadena, CA",0,0,Habeas,District Court,Mary M. Schroeder,Harry Pregerson,Jacqueline H. Nguyen,2,1,1,1,3
+223,12-70014,"Vigen Najaryan v. Eric Holder, Jr.",2014-11-19,"Pasadena, CA",0,0,Agency,Board of Immigration Appeals,Andrew J. Kleinfeld,Kim McLane Wardlaw,Matthew F. Kennelly,1,1,1,1,2
+224,13-50325,USA v. Akil Daniels,2014-11-19,"Pasadena, CA",0,0,Criminal,District Court,Andrew J. Kleinfeld,Kim McLane Wardlaw,Matthew F. Kennelly,1,1,1,1,2
+225,13-50428,"USA v. Donnell Delgado, Jr.",2014-11-19,"Pasadena, CA",1,0,Criminal,District Court,William A. Fletcher,Jay S. Bybee,James K. Singleton,0,0,0,0,1
+226,13-50540,USA v. Ramon Beltran-Sandoval,2014-11-19,"Pasadena, CA",0,0,Criminal,District Court,Andrew J. Kleinfeld,Kim McLane Wardlaw,Matthew F. Kennelly,1,1,1,1,2
+227,13-30296,USA v. Derek Bellamy,2014-11-19,"Portland, OR",1,0,Criminal,District Court,Richard R. Clifton,"Milan D. Smith, Jr.",Andrew D. Hurwitz,0,0,0,0,1
+228,13-30366,USA v. Duaine Bowden,2014-11-19,"Portland, OR",1,0,Criminal,District Court,Richard R. Clifton,"Milan D. Smith, Jr.",Andrew D. Hurwitz,0,0,0,0,1
+229,14-35173,"Saint Alphonsus Medical Center, et al v. St. Luke's Health System, LTD, et al",2014-11-19,"Portland, OR",1,1,Civil,District Court,Richard R. Clifton,"Milan D. Smith, Jr.",Andrew D. Hurwitz,0,0,0,0,1
+230,11-70772,"Jorge Mayta v. Eric Holder, Jr.",2014-11-19,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,Marsha S. Berzon,Johnnie B. Rawlinson,Elaine E. Bucklo,3,1,1,1,3
+231,12-16590,"USA v. Bryon Pickle, et al",2014-11-19,"San Francisco, CA",0,1,Civil,District Court,Marsha S. Berzon,Johnnie B. Rawlinson,Elaine E. Bucklo,3,1,1,1,3
+232,12-16688,"Marty Cortez v. Bill Skol, et al",2014-11-19,"San Francisco, CA",0,1,Prisoner,District Court,Ronald M. Gould,Paul J. Watford,Michelle T. Friedland,1,1,1,1,3
+233,12-16813,"Fresno-Madera Fed'l Land Bank v. Aron Margosian, et al",2014-11-19,"San Francisco, CA",0,0,Civil,District Court,Marsha S. Berzon,Johnnie B. Rawlinson,Elaine E. Bucklo,3,1,1,1,3
+234,12-16857,Byron Chapman v. Pier 1 Imports,2014-11-19,"San Francisco, CA",0,1,Civil,District Court,Marsha S. Berzon,Johnnie B. Rawlinson,Elaine E. Bucklo,3,1,1,1,3
+235,12-17564,"Dino Kyzar v. Charles Ryan, et al",2014-11-19,"San Francisco, CA",0,1,Habeas,District Court,Marsha S. Berzon,Johnnie B. Rawlinson,Elaine E. Bucklo,3,1,1,1,3
+236,13-10281,USA v. Tarl Brandon,2014-11-19,"San Francisco, CA",0,0,Criminal,District Court,"John T. Noonan, Jr.",Ferdinand F. Fernandez,Sandra S. Ikuta,1,1,1,1,0
+237,13-10534,USA v. Jose Martinez,2014-11-19,"San Francisco, CA",0,0,Criminal,District Court,Marsha S. Berzon,Johnnie B. Rawlinson,Elaine E. Bucklo,3,1,1,1,3
+238,13-15474,Charles Smith v. M. McDonald,2014-11-19,"San Francisco, CA",0,0,Habeas,District Court,Ronald M. Gould,Paul J. Watford,Michelle T. Friedland,1,1,1,1,3
+239,13-15691,"State of Arizona, et al v. Tucson Unified School District",2014-11-19,"San Francisco, CA",1,0,Civil,District Court,Sidney R. Thomas,Stephen Reinhardt,Morgan Christen,1,0,1,0,3
+240,08-72896,Hector Ramirez v. Eric H. Holder Jr.,2014-11-20,"Pasadena, CA",0,1,Agency,Board of Immigration Appeals,Kim McLane Wardlaw,Richard A. Paez,Matthew F. Kennelly,1,2,1,1,3
+241,11-70086,"Abu Howlader v. Eric Holder, Jr.",2014-11-20,"Pasadena, CA",1,0,Agency,Board of Immigration Appeals,A. Wallace Tashima,William A. Fletcher,Jay S. Bybee,0,1,0,1,2
+242,12-56171,"Alfonso January v. Dr. Pepper Snapple Group, et al",2014-11-20,"Pasadena, CA",1,0,Civil,District Court,A. Wallace Tashima,William A. Fletcher,Jay S. Bybee,0,1,0,1,2
+243,12-57309,"Joel Alcox v. Jeffrey Beard, et al",2014-11-20,"Pasadena, CA",0,0,Habeas,District Court,Kim McLane Wardlaw,Richard A. Paez,Matthew F. Kennelly,1,2,1,1,3
+244,13-50302,USA v. Jesus Aguilar-Garcia,2014-11-20,"Pasadena, CA",0,0,Criminal,District Court,Mary M. Schroeder,Jacqueline H. Nguyen,Jack Zouhary,2,1,1,1,2
+245,13-50528,USA v. Jose Alvarado-Pineda,2014-11-20,"Pasadena, CA",1,1,Criminal,District Court,A. Wallace Tashima,William A. Fletcher,Jay S. Bybee,0,1,0,1,2
+246,14-50129,USA v. Antuan Dunlap,2014-11-20,"Pasadena, CA",1,0,Criminal,District Court,A. Wallace Tashima,William A. Fletcher,Jay S. Bybee,0,1,0,1,2
+247,12-99003,Clark Elmore v. Stephen Sinclair,2014-11-20,"Portland, OR",1,1,Prisoner death penalty,District Court,Richard R. Clifton,"Milan D. Smith, Jr.",Andrew D. Hurwitz,0,0,0,0,1
+248,11-71282,"Ipinbhai Patel v. Eric Holder, Jr.",2014-11-20,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,Marsha S. Berzon,Johnnie B. Rawlinson,Elaine E. Bucklo,3,1,1,1,3
+249,12-10215,USA v. Jason Wright,2014-11-20,"San Francisco, CA",1,0,Criminal,District Court,Sidney R. Thomas,Stephen Reinhardt,Morgan Christen,1,0,1,0,3
+250,12-15271,"Brian O'Keefe v. Doug Gillespie, et al",2014-11-20,"San Francisco, CA",1,0,Habeas,Other,Sidney R. Thomas,Stephen Reinhardt,Morgan Christen,1,0,1,0,3
+251,12-16883,"Edward Harvey v. County of Navajo, et al",2014-11-20,"San Francisco, CA",0,0,Civil,District Court,Ronald M. Gould,Paul J. Watford,"Solomon Oliver, Jr.",0,2,0,1,3
+252,12-16972,"George Pasion v. John Haviland, et al",2014-11-20,"San Francisco, CA",0,0,Prisoner,District Court,Ronald M. Gould,Paul J. Watford,"Solomon Oliver, Jr.",0,2,0,1,3
+253,12-17151,"David Robinson, et al v. Sally Jewell, et al",2014-11-20,"San Francisco, CA",1,1,Civil,District Court,Sidney R. Thomas,Stephen Reinhardt,Morgan Christen,1,0,1,0,3
+254,13-10686,USA v. Matthias Haddock,2014-11-20,"San Francisco, CA",0,0,Criminal,District Court,Marsha S. Berzon,Johnnie B. Rawlinson,Elaine E. Bucklo,3,1,1,1,3
+255,13-16991,USA v. Cals Ifenatuora,2014-11-20,"San Francisco, CA",0,0,Criminal,Other,Ronald M. Gould,Paul J. Watford,"Solomon Oliver, Jr.",0,2,0,1,3
+256,14-70158,"Mary Ann Sussex, et al v. USDC-NVL",2014-11-20,"San Francisco, CA",0,1,Original proceeding,District Court,Ferdinand F. Fernandez,Sandra S. Ikuta,William H. Albritton III,1,1,1,1,0
+257,12-50371,"USA v. Salvador Hernandez, Jr.",2014-11-21,"Pasadena, CA",1,0,Criminal,District Court,William A. Fletcher,Jay S. Bybee,David A. Ezra,0,0,0,0,1
+258,12-55100,Thomas Maniscalco v. A. M. Gonzales,2014-11-21,"Pasadena, CA",0,0,Habeas,District Court,Andrew J. Kleinfeld,Richard A. Paez,Dana L. Christensen,0,1,0,1,2
+259,12-56397,"Charles Windham v. Matthew Cate, et al",2014-11-21,"Pasadena, CA",1,0,Habeas,District Court,William A. Fletcher,Jay S. Bybee,David A. Ezra,0,0,0,0,1
+260,12-56698,John Alcantara v. Leland McEwen,2014-11-21,"Pasadena, CA",0,0,Habeas,District Court,Andrew J. Kleinfeld,Richard A. Paez,Dana L. Christensen,0,1,0,1,2
+261,13-50247,USA v. Timothy Murphy,2014-11-21,"Pasadena, CA",1,0,Criminal,District Court,William A. Fletcher,Jay S. Bybee,David A. Ezra,0,0,0,0,1
+262,13-50517,USA v. Antonio Galarza-Bautista,2014-11-21,"Pasadena, CA",1,0,Criminal,District Court,William A. Fletcher,Jay S. Bybee,David A. Ezra,0,0,0,0,1
+263,13-56442,USA v. Jaime Price,2014-11-21,"Pasadena, CA",0,0,Criminal,Other,Andrew J. Kleinfeld,Richard A. Paez,Dana L. Christensen,0,1,0,1,2
+264,12-36064,"in re: Williams, Love, et al v. Heather Brann",2014-11-21,"Portland, OR",1,0,Bankruptcy,District Court,Richard R. Clifton,"Milan D. Smith, Jr.",Andrew D. Hurwitz,0,0,0,0,1
+265,13-35946,Steven Donoghue v. Jeff Premo,2014-11-21,"Portland, OR",1,0,Habeas,District Court,Richard R. Clifton,"Milan D. Smith, Jr.",Andrew D. Hurwitz,0,0,0,0,1
+267,11-15472,"David Barboza v. CA Assn of Prof Firefighters, et al",2014-11-21,"San Francisco, CA",0,1,Civil,Other,John T. Noonan,Sandra S. Ikuta,William H. Albritton III,1,0,1,0,0
+268,12-16906,"Harold DeGraff v. Perkins Coie, et al",2014-11-21,"San Francisco, CA",1,0,Civil,Other,J. Michael Seabright,Diarmuid F. O'Scannlain,Morgan Christen,1,0,1,0,1
+269,12-16958,"EXC Inc., et al v. Jamien Jensen, et al",2014-11-21,"San Francisco, CA",0,0,Civil,District Court,Johnnie B. Rawlinson,Michelle T. Friedland,Consuelo B. Marshall,3,2,1,1,3
+270,12-16980,"Black Mesa Water Coalition, et al v. Sally Jewell",2014-11-21,"San Francisco, CA",0,1,Civil,District Court,Ronald M. Gould,Paul J. Watford,"Solomon Oliver, Jr.",0,2,0,1,3
+271,12-16983,"Bank of Montreal v. Frederick Salyer, et al",2014-11-21,"San Francisco, CA",0,0,Civil,District Court,Johnnie B. Rawlinson,Michelle T. Friedland,Consuelo B. Marshall,3,2,1,1,3
+272,12-17439,"David Barboza v. CA Assn of Prof Firefighters, et al",2014-11-21,"San Francisco, CA",0,0,Civil,District Court,John T. Noonan,Sandra S. Ikuta,William H. Albritton III,1,0,1,0,0
+273,12-17601,Robert Segalman v. Southwest Airlines Co.,2014-11-21,"San Francisco, CA",0,0,Civil,District Court,Johnnie B. Rawlinson,Michelle T. Friedland,Consuelo B. Marshall,3,2,1,1,3
+274,12-17739,"Clarence Gipbsin v. M. De Forest, et al",2014-11-21,"San Francisco, CA",0,0,Prisoner,District Court,Johnnie B. Rawlinson,Michelle T. Friedland,Consuelo B. Marshall,3,2,1,1,3
+275,12-72326,"Augustin Valenzuela Gallardo v. Eric Holder, Jr.",2014-11-21,"San Francisco, CA",1,1,Agency,Board of Immigration Appeals,Sidney R. Thomas,Morgan Christen,J. Michael Seabright,1,0,1,0,2
+276,12-72464,"Slone Revocable Trust, et al v. CIR",2014-11-21,"San Francisco, CA",0,1,Tax Court,Other,John T. Noonan,Sandra S. Ikuta,William H. Albritton III,1,0,1,0,0
+277,12-72527,Salus Mundi Foundation v. CIR,2014-11-21,"San Francisco, CA",0,1,Tax Court,Other,John T. Noonan,Sandra S. Ikuta,William H. Albritton III,1,0,1,0,0
+278,13-16285,"Manuel Ortega Melendres, et al v. Joseph Arpaio, et al",2014-12-03,"San Francisco, CA",1,1,Civil,District Court,J. Clifford Wallace,Susan P. Graber,Marsha S. Berzon,2,0,1,0,2
+279,09-56130,Gregory Shehee v. Leroy Baca,2014-12-08,"Pasadena, CA",0,0,Habeas,District Court,Susan P. Graber,Ronald M. Gould,Consuelo M. Callahan,2,1,1,1,2
+281,12-55024,Pablo Bastidas v. Kevin Chappell,2014-12-08,"Pasadena, CA",0,1,Habeas,District Court,Harry Pregerson,Kim McLane Wardlaw,Marsha S. Berzon,2,1,1,1,3
+282,12-55041,Keith Mitchell v. Anthony Hedgpeth,2014-12-08,"Pasadena, CA",0,1,Habeas,Other,Harry Pregerson,Kim McLane Wardlaw,Marsha S. Berzon,2,1,1,1,3
+283,13-50237,USA v. Alejandro Burgos-Ortega,2014-12-08,"Pasadena, CA",0,1,Criminal,District Court,Susan P. Graber,Ronald M. Gould,Consuelo M. Callahan,2,1,1,1,2
+284,13-50485,USA v. Jasperson Ogburn,2014-12-08,"Pasadena, CA",0,0,Criminal,District Court,Harry Pregerson,Kim McLane Wardlaw,Marsha S. Berzon,2,1,1,1,3
+285,14-50027,USA v. Citlalli Flores,2014-12-08,"Pasadena, CA",0,1,Criminal,District Court,Harry Pregerson,Kim McLane Wardlaw,Marsha S. Berzon,2,1,1,1,3
+286,14-50335,USA v. Cesar Moroyoqui-Gutierrez,2014-12-08,"Pasadena, CA",1,0,Criminal,District Court,Barry G. Silverman,Carlos T. Bea,Robert Holmes Bell,0,1,0,1,1
+287,14-56779,"Jose Ibarra, et al v. Manheim Investments, Inc., et al",2014-12-08,"Pasadena, CA",0,1,Civil,District Court,Susan P. Graber,Ronald M. Gould,Consuelo M. Callahan,2,1,1,1,2
+288,12-10345,USA v. Brett Depue,2014-12-08,"San Francisco, CA",0,0,Criminal,District Court,A. Wallace Tashima,Richard A. Paez,Gordon J. Quist,0,2,0,1,2
+289,12-17105,Robert Morris v. Christopher Long,2014-12-08,"San Francisco, CA",1,0,Civil,District Court,Johnnie B. Rawlinson,Mary H. Murguia,Gloria M. Navarro,3,3,1,1,3
+290,12-17133,Mark Schwartz v. USA,2014-12-08,"San Francisco, CA",1,0,Civil,District Court,Johnnie B. Rawlinson,Mary H. Murguia,Gloria M. Navarro,3,3,1,1,3
+291,12-70076,"German Zuniga-Hurtado v. Eric Holder, Jr.",2014-12-08,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,Diarmuid F. O’Scannlain,N. Randy Smith,Andrew D. Hurwitz,0,0,0,0,1
+292,12-74122,"Robert Small v. Eric Holder, Jr.",2014-12-08,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,A. Wallace Tashima,Richard A. Paez,Gordon J. Quist,0,2,0,1,2
+293,13-15378,"Winifred Jiau v. Kaire Poole, et al",2014-12-08,"San Francisco, CA",1,0,Habeas,District Court,Johnnie B. Rawlinson,Mary H. Murguia,Gloria M. Navarro,3,3,1,1,3
+294,14-10124,USA v. Ramon Ochoa,2014-12-08,"San Francisco, CA",1,1,Criminal,District Court,Johnnie B. Rawlinson,Mary H. Murguia,Gloria M. Navarro,3,3,1,1,3
+295,13-35290,"Lester Shinault v. Dick Hawks, et al",2014-12-08,"Seattle, WA",1,1,Prisoner,District Court,Michael Daly Hawkins,M. Margaret McKeown,Richard C. Tallman,1,0,1,0,3
+296,12-50081,USA v. Galvin Gibson,2014-12-09,"Pasadena, CA",0,0,Criminal,District Court,Ronald Lee Gilman,Susan P. Graber,Consuelo M. Callahan,2,1,1,1,2
+297,12-50608,USA v. Steven Yamashiro,2014-12-09,"Pasadena, CA",1,1,Criminal,District Court,Barry G. Silverman,Carlos T. Bea,Robert Holmes Bell,0,1,0,1,1
+298,12-56958,"Daniel Neelon v. Stan Bharti, et al",2014-12-09,"Pasadena, CA",0,0,Civil,District Court,Kim McLane Wardlaw,Marsha S. Berzon,William E. Smith,2,1,1,1,2
+299,12-57089,"Rajesh Gaur v. City of Hope, et al",2014-12-09,"Pasadena, CA",0,0,Civil,District Court,Kim McLane Wardlaw,Marsha S. Berzon,William E. Smith,2,1,1,1,2
+300,12-57116,Kathy Wright v. UPS,2014-12-09,"Pasadena, CA",0,0,Civil,District Court,Kim McLane Wardlaw,Marsha S. Berzon,William E. Smith,2,1,1,1,2
+301,13-50465,"USA v. Douglas McClain, Jr.",2014-12-09,"Pasadena, CA",1,0,Criminal,District Court,Barry G. Silverman,Carlos T. Bea,Robert Holmes Bell,0,1,0,1,1
+302,13-50515,USA v. Claudio Dibe,2014-12-09,"Pasadena, CA",0,1,Criminal,District Court,Ronald Lee Gilman,Susan P. Graber,Consuelo M. Callahan,2,1,1,1,2
+304,13-56829,Christopher Jones v. Matthew Cate,2014-12-09,"Pasadena, CA",1,0,Habeas,District Court,Barry G. Silverman,Carlos T. Bea,Robert Holmes Bell,0,1,0,1,1
+305,11-71390,"Gurinderpal Setia, et al v. Eric Holder, Jr.",2014-12-09,"San Francisco, CA",0,0,Agency,Board of Immigration Appeals,Diarmuid F. O’Scannlain,Raymond C. Fisher,Andrew D. Hurwitz,0,0,0,0,2
+306,12-16234,"John Flowers v. Jack Palmer, et al",2014-12-09,"San Francisco, CA",1,0,Habeas,District Court,Alex Kozinski,Johnnie B. Rawlinson,Mary H. Murguia,2,2,1,1,2
+307,12-16601,"Fox Test Prep, et al v. Facebook, Inc.",2014-12-09,"San Francisco, CA",0,0,Civil,District Court,A. Wallace Tashima,Richard A. Paez,Gordon J. Quist,0,2,0,1,2
+308,12-16803,Miae Decovich v. Anthem Life Ins Co,2014-12-09,"San Francisco, CA",0,0,Civil,District Court,Diarmuid F. O’Scannlain,Raymond C. Fisher,Andrew D. Hurwitz,0,0,0,0,2
+309,13-10269,USA v. Gerardo Gonzalez-Torres,2014-12-09,"San Francisco, CA",0,0,Criminal,District Court,Richard A. Paez,A. Wallace Tashima,Gordon J. Quist,0,2,0,1,2
+310,13-15537,"Fredys Martinez v. Jack Palmer, et al",2014-12-09,"San Francisco, CA",1,0,Habeas,District Court,Alex Kozinski,Johnnie B. Rawlinson,Mary H. Murguia,2,2,1,1,2
+311,13-15799,David Hill v. T. Virga,2014-12-09,"San Francisco, CA",0,0,Habeas,District Court,Diarmuid F. O’Scannlain,Raymond C. Fisher,Andrew D. Hurwitz,0,0,0,0,2
+312,13-16435,"Brian Brown v. Atty Gen NVR, et al",2014-12-09,"San Francisco, CA",1,0,Habeas,District Court,Alex Kozinski,Johnnie B. Rawlinson,Mary H. Murguia,2,2,1,1,2
+313,13-30365,USA v. Joseph Newbill,2014-12-09,"Seattle, WA",1,0,Criminal,District Court,Michael Daly Hawkins,M. Margaret McKeown,Richard C. Tallman,1,0,1,0,3
+314,11-71497,"Ragab Rezek v. Eric Holder, Jr.",2014-12-10,"Pasadena, CA",0,0,Agency,Board of Immigration Appeals,Harry Pregerson,John T. Noonan,Kim McLane Wardlaw,1,1,1,1,2
+315,12-50102,USA v. Shontovia Debose,2014-12-10,"Pasadena, CA",1,0,Criminal,District Court,Barry G. Silverman,Carlos T. Bea,Morgan Christen,1,1,1,1,2
+316,12-55246,Anthony Gugliotta v. Silvia Garcia,2014-12-10,"Pasadena, CA",0,0,Habeas,District Court,Harry Pregerson,John T. Noonan,Kim McLane Wardlaw,1,1,1,1,2
+317,12-55744,"Michael Wilson v. Frank Chavez, et al",2014-12-10,"Pasadena, CA",0,0,Habeas,District Court,Harry Pregerson,John T. Noonan,Kim McLane Wardlaw,1,1,1,1,2
+318,12-55763,Prentice Jones v. Gary Sandor,2014-12-10,"Pasadena, CA",0,0,Habeas,District Court,Susan P. Graber,Ronald M. Gould,Consuelo M. Callahan,2,1,1,1,2
+319,12-56193,Dewoyne Potts v. Dalinda Harman,2014-12-10,"Pasadena, CA",0,0,Habeas,District Court,Susan P. Graber,Ronald M. Gould,Consuelo M. Callahan,2,1,1,1,2
+320,13-56635,USA v. Allen Johnson,2014-12-10,"Pasadena, CA",1,0,Habeas,District Court,Barry G. Silverman,Carlos T. Bea,Morgan Christen,1,1,1,1,2
+321,12-17080,"PTF for Operating Engineers v. Yahoo! Inc., et al",2014-12-10,"San Francisco, CA",1,0,Civil,District Court,Alex Kozinski,Johnnie B. Rawlinson,Mary H. Murguia,2,2,1,1,2
+322,13-10264,USA v. George Windley,2014-12-10,"San Francisco, CA",0,0,Criminal,District Court,Raymond C. Fisher,Richard A. Paez,Gordon J. Quist,0,1,0,1,2
+323,13-10428,"USA v. Albert Hernandez, Jr.",2014-12-10,"San Francisco, CA",1,0,Criminal,Other,Alex Kozinski,Johnnie B. Rawlinson,Mary H. Murguia,2,2,1,1,2
+324,13-10503,USA v. Michael Quiel,2014-12-10,"San Francisco, CA",0,0,Criminal,District Court,Diarmuid F. O’Scannlain,N. Randy Smith,Andrew D. Hurwitz,0,0,0,0,1
+325,13-16054,"Willie Coleman, III v. D. Sisto",2014-12-10,"San Francisco, CA",1,0,Habeas,District Court,Alex Kozinski,Johnnie B. Rawlinson,Mary H. Murguia,2,2,1,1,2
+326,13-16174,"Joseph Cornett v. Domingo Uribe, Jr.",2014-12-10,"San Francisco, CA",0,0,Habeas,District Court,Raymond C. Fisher,Richard A. Paez,Gordon J. Quist,0,1,0,1,2
+327,13-35341,R. Klein v. Doyle Beck,2014-12-10,"Seattle, WA",1,0,Civil,District Court,Michael Daly Hawkins,M. Margaret McKeown,Richard C. Tallman,1,0,1,0,3
+328,13-35419,Karry Deck v. Carolyn Colvin,2014-12-10,"Seattle, WA",1,0,Civil,District Court,Michael Daly Hawkins,M. Margaret McKeown,Richard C. Tallman,1,0,1,0,3
+329,14-35483,James Sanderson v. Marion Feather,2014-12-10,"Seattle, WA",1,0,Habeas,Other,Michael Daly Hawkins,M. Margaret McKeown,Richard C. Tallman,1,0,1,0,3
+330,12-57059,in re: Creditors Comm Adamson Apparel v. Arnold Simon,2014-12-11,"Pasadena, CA",0,1,Bankruptcy,District Court,Ronald Lee Gilman,Susan P. Graber,Consuelo M. Callahan,2,1,1,1,2
+331,12-57081,"Salvatore Gallucci, et al v. Henry Gonzales, et al",2014-12-11,"Pasadena, CA",0,0,Civil,District Court,Kim McLane Wardlaw,Marsha S. Berzon,William E. Smith,2,1,1,1,2
+332,13-50348,USA v. Lorenzo Gonzalez,2014-12-11,"Pasadena, CA",0,1,Criminal,Other,Kim McLane Wardlaw,Marsha S. Berzon,William E. Smith,2,1,1,1,2
+333,13-50371,USA v. Margarito Vargas,2014-12-11,"Pasadena, CA",0,0,Criminal,District Court,Kim McLane Wardlaw,Marsha S. Berzon,William E. Smith,2,1,1,1,2
+334,09-99023,Conrad Zapien v. Michael Martel,2014-12-11,"San Francisco, CA",1,1,Prisoner death penalty,District Court,Alex Kozinski,Johnnie B. Rawlinson,Mary H. Murguia,2,2,1,1,2
+335,12-17119,Paul Harrington v. EquiTrust Life Ins Co,2014-12-11,"San Francisco, CA",0,1,Civil,District Court,Diarmuid F. O’Scannlain,Raymond C. Fisher,Andrew D. Hurwitz,0,0,0,0,2
+336,13-10467,USA v. Nolan McDermott,2014-12-11,"San Francisco, CA",0,0,Criminal,District Court,A. Wallace Tashima,Richard A. Paez,Frederic Block,0,2,0,1,3
+337,13-10500,USA v. Jesus Alvarez-Ulloa,2014-12-11,"San Francisco, CA",0,1,Criminal,District Court,A. Wallace Tashima,Richard A. Paez,Frederic Block,0,2,0,1,3
+338,13-16706,Milan Pakes v. P.D. Brazelton,2014-12-11,"San Francisco, CA",0,0,Habeas,District Court,A. Wallace Tashima,Richard A. Paez,Frederic Block,0,2,0,1,3
+339,13-30057,USA v. Clement King,2014-12-11,"Seattle, WA",0,0,Criminal,District Court,M. Margaret McKeown,Richard C. Tallman,John B. Owens,1,0,1,0,3
+340,13-30262,USA v. Victor Berrelleza-Verduzco,2014-12-11,"Seattle, WA",0,0,Criminal,District Court,M. Margaret McKeown,Richard C. Tallman,John B. Owens,1,0,1,0,3
+341,13-30361,USA v. Richard Ortiz,2014-12-11,"Seattle, WA",0,1,Criminal,Other,M. Margaret McKeown,Richard C. Tallman,John B. Owens,1,0,1,0,3
+342,11-70898,"Karine Stepanian, et al v. Eric Holder, Jr.",2014-12-12,"Pasadena, CA",0,0,Agency,Board of Immigration Appeals,Harry Pregerson,Kim McLane Wardlaw,Marsha S. Berzon,2,1,1,1,3
+343,11-71386,"Imran Shams v. Eric Holder, Jr.",2014-12-12,"Pasadena, CA",0,0,Agency,Board of Immigration Appeals,Harry Pregerson,Kim McLane Wardlaw,Marsha S. Berzon,2,1,1,1,3
+344,12-56058,Arthur Nevarez v. J. Katavich,2014-12-12,"Pasadena, CA",0,0,Habeas,District Court,Susan P. Graber,Ronald M. Gould,Consuelo M. Callahan,2,1,1,1,2
+345,12-56481,"in re: Ronald Tutor and Zelus, LLC v. Ronald Durkin",2014-12-12,"Pasadena, CA",0,0,Bankruptcy,District Court,Harry Pregerson,Kim McLane Wardlaw,Marsha S. Berzon,2,1,1,1,3
+346,12-57130,Christopher Mendoza v. Nordstrom,2014-12-12,"Pasadena, CA",0,1,Civil,District Court,Susan P. Graber,Ronald M. Gould,Consuelo M. Callahan,2,1,1,1,2
+347,12-60069,in re: Carolyn Davis v. U.S. Bank,2014-12-12,"Pasadena, CA",0,1,Bankruptcy,Other,Susan P. Graber,Ronald M. Gould,Consuelo M. Callahan,2,1,1,1,2
+348,13-50304,USA v. Luis Rivas,2014-12-12,"Pasadena, CA",0,0,Criminal,District Court,Harry Pregerson,Kim McLane Wardlaw,Marsha S. Berzon,2,1,1,1,3
+349,13-50376,USA v. Luis Sanchez,2014-12-12,"Pasadena, CA",0,0,Criminal,District Court,Susan P. Graber,Ronald M. Gould,Consuelo M. Callahan,2,1,1,1,2
+350,10-72524,"Fesehaye Habte v. Eric Holder, Jr.",2014-12-12,"San Francisco, CA",1,0,Agency,Board of Immigration Appeals,Raymond C. Fisher,Johnnie B. Rawlinson,Mary H. Murguia,2,2,1,1,3
+351,11-70513,"Prabh Sirmar v. Eric Holder, Jr.",2014-12-12,"San Francisco, CA",1,0,Agency,Board of Immigration Appeals,Raymond C. Fisher,Johnnie B. Rawlinson,Mary H. Murguia,2,2,1,1,3
+352,12-17215,"Sunita Sethi v. Seagate US LLC Grp Disability, et al",2014-12-12,"San Francisco, CA",1,0,Civil,District Court,Raymond C. Fisher,Johnnie B. Rawlinson,Mary H. Murguia,2,2,1,1,3
+353,12-17251,"Michael Ewert v. Ebay, Inc.",2014-12-12,"San Francisco, CA",0,0,Civil,District Court,A. Wallace Tashima,Richard A. Paez,Frederic Block,0,2,0,1,3
+354,12-17259,"John Loudermilk, et al v. Julie Rhodes, et al",2014-12-12,"San Francisco, CA",0,0,Civil,District Court,Diarmuid F. O’Scannlain,N. Randy Smith,Andrew D. Hurwitz,0,0,0,0,1
+355,12-17271,"Ronald Gutierrez v. Wells Fargo Bank, et al",2014-12-12,"San Francisco, CA",0,0,Civil,District Court,Diarmuid F. O’Scannlain,N. Randy Smith,Andrew D. Hurwitz,0,0,0,0,1
+356,12-17283,Ruiz Food Products v. Catlin Syndicate Limited,2014-12-12,"San Francisco, CA",0,0,Civil,District Court,Diarmuid F. O’Scannlain,N. Randy Smith,Andrew D. Hurwitz,0,0,0,0,1
+357,14-15133,David Edwards v. Gary Swarthout,2014-12-12,"San Francisco, CA",0,0,Habeas,District Court,A. Wallace Tashima,Richard A. Paez,Frederic Block,0,2,0,1,3

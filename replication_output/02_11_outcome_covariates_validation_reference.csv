@@ -1,0 +1,355 @@
+hearing_id,case_num,hearing_date,video,precedent,case_type,case_origin,outcome_status,source_url
+1,12-70147,2014-08-04,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2723857/ricardo-rivera-gomez-v-eric-holder-jr/
+2,13-35190,2014-08-04,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2798112/timothy-blixseth-v-yellowstone-mountain-club/
+3,13-50470,2014-08-04,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2721881/united-states-v-mike-niko/
+4,13-56615,2014-08-04,0,1,NA,NA,published,https://www.courtlistener.com/opinion/2801464/daniel-zavala-v-richard-ives/
+5,13-56806,2014-08-04,0,1,NA,NA,published,https://www.courtlistener.com/opinion/2749075/the-people-of-the-state-of-cal-v-intelligender-llc/
+6,14-56075,2014-08-04,0,1,NA,NA,published,https://www.courtlistener.com/opinion/2720239/geraldine-doyle-v-onewest-bank-fsb/
+7,10-55423,2014-08-05,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2723433/jerome-scott-sr-v-sylvia-garcia/
+8,12-57315,2014-08-05,0,1,Civil,Santa Ana District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/03/02/12-57315.pdf
+9,12-72383,2014-08-05,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2721446/nader-ben-ghalba-v-eric-holder-jr/
+10,13-35113,2014-08-05,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2778881/timothy-blixseth-v-brian-a-glasser/
+11,13-50584,2014-08-05,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2740381/united-states-v-ramon-andrade-castillo/
+12,14-35159,2014-08-05,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2741362/glasser-v-blixseth-in-re-yellowstone-mountain-club-llc/
+13,10-56201,2014-08-06,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2722299/ashley-lowe-v-deborah-k-johnson/
+14,10-56466,2014-08-06,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2721444/united-states-v-william-mccray/
+15,11-71307,2014-08-06,0,1,Agency,Board of Immigration Appeals,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/10/19/11-71307.pdf
+16,11-55873,2014-08-07,0,0,Habeas,San Diego District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/09/17/11-55873.pdf
+17,12-50152,2014-08-07,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2724115/united-states-v-edward-ferguson/
+18,12-56404,2014-08-07,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2721445/us-securities-exchange-commission-v-brookstreet-securities-corp/
+19,12-56690,2014-08-07,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2722296/reginald-smith-v-county-of-los-angeles/
+20,09-73454,2014-08-08,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2731913/yongji-quan-v-eric-holder-jr/
+21,12-56405,2014-08-08,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2745598/nuscience-corp-v-robert-henkel/
+22,13-50132,2014-08-08,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/3187790/united-states-v-pablo-palacios-gomez/
+23,13-10452,2014-08-11,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2720591/united-states-v-german-acosta-salinas/
+24,14-15139,2014-08-12,0,1,NA,NA,published,https://www.courtlistener.com/opinion/2770321/city-of-san-jose-v-office-of-the-commissioner-of-baseball/
+25,12-36034,2014-08-13,1,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2750615/shell-gulf-of-mexico-inc-v-center-for-biological-diversity-inc/
+26,13-35709,2014-08-13,1,NA,NA,NA,review_multiple,NA
+27,13-35866,2014-08-13,1,1,Civil,Anchorage District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/12/29/13-35866.pdf
+28,12-16448,2014-08-13,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2720596/marcus-may-v-att-umbrella-benefit-plan-1/
+29,13-17339,2014-08-13,0,NA,NA,NA,review_multiple,NA
+30,13-70162,2014-08-13,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2740388/jonathan-reyes-v-eric-holder-jr/
+31,12-35526,2014-08-14,1,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2722295/united-states-v-dennis-suesue/
+32,12-35852,2014-08-14,1,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2722298/fredilito-tumbaga-v-united-states/
+33,13-35115,2014-08-14,1,1,Civil,Anchorage District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/09/10/13-35115.pdf
+34,12-16311,2014-08-14,0,0,Civil,San Francisco District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/09/11/12-16311.pdf
+35,13-10143,2014-08-14,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2748373/united-states-v-suibin-zhang/
+36,12-16256,2014-08-15,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2746156/wendy-collier-v-reliastar-life-insurance/
+37,13-30125,2014-08-25,0,NA,NA,NA,unmatched,NA
+38,13-30144,2014-08-25,0,0,Criminal,Billings District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/09/10/13-30144.pdf
+39,13-30245,2014-08-25,0,NA,NA,NA,unmatched,NA
+40,11-57154,2014-08-26,0,NA,NA,NA,unmatched,NA
+41,13-50290,2014-08-26,0,0,Criminal,Los Angeles District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2015/12/08/13-50290.pdf
+42,12-35801,2014-08-26,0,1,Habeas,Portland District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/10/27/12-35801.pdf
+43,13-30212,2014-08-26,0,1,Criminal,Spokane District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/11/24/13-30212.pdf
+44,13-30247,2014-08-26,0,NA,NA,NA,unmatched,NA
+45,13-35313,2014-08-26,0,NA,NA,NA,unmatched,NA
+46,13-35319,2014-08-26,0,0,Civil,Tacoma District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/11/06/13-35319.pdf
+47,12-10579,2014-08-27,1,NA,NA,NA,unmatched,NA
+48,13-17005,2014-08-27,0,NA,NA,NA,unmatched,NA
+49,10-71973,2014-08-27,0,NA,NA,NA,unmatched,NA
+50,11-56181,2014-08-27,0,NA,NA,NA,unmatched,NA
+51,12-56661,2014-08-27,0,0,Civil,Los Angeles District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/10/02/12-56661.pdf
+52,12-56678,2014-08-27,0,NA,NA,NA,unmatched,NA
+53,14-50008,2014-08-27,0,NA,NA,NA,unmatched,NA
+54,13-35079,2014-08-27,0,NA,NA,NA,unmatched,NA
+55,11-56949,2014-08-28,0,1,Habeas,Santa Ana District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/03/19/11-56949.pdf
+56,12-56689,2014-08-28,0,NA,NA,NA,unmatched,NA
+57,12-56737,2014-08-28,0,1,Civil,Los Angeles District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/03/04/12-56737.pdf
+58,13-30297,2014-08-29,0,1,Criminal,Billings District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/06/08/13-30297.pdf
+59,13-30334,2014-08-29,0,NA,NA,NA,unmatched,NA
+60,13-35416,2014-08-29,0,0,Civil,Boise District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/11/04/13-35416.pdf
+61,12-17668,2014-09-08,1,NA,NA,NA,unmatched,NA
+62,13-10146,2014-09-08,0,1,Criminal,Phoenix District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/11/24/13-10146.pdf
+63,13-16959,2014-09-08,0,NA,NA,NA,unmatched,NA
+64,13-70903,2014-09-08,0,NA,NA,NA,unmatched,NA
+65,14-15713,2014-09-08,0,NA,NA,NA,unmatched,NA
+66,14-35420,2014-09-08,1,1,Civil,Boise District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/10/07/14-35420.pdf
+67,11-17911,2014-09-09,1,NA,NA,NA,unmatched,NA
+68,12-15682,2014-09-09,0,0,Habeas,Sacramento District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/09/26/12-15682.pdf
+69,12-16307,2014-09-09,1,NA,NA,NA,unmatched,NA
+70,12-17683,2014-09-09,0,NA,NA,NA,unmatched,NA
+71,13-10377,2014-09-09,1,1,Criminal,Phoenix District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/10/24/13-10377.pdf
+72,09-73764,2014-09-10,0,NA,NA,NA,unmatched,NA
+73,12-16228,2014-09-10,0,1,Civil,Las Vegas District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/12/02/12-16228.pdf
+74,12-99005,2014-09-10,1,1,Prisoner Death Penalty,San Diego District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/06/09/12-99005.pdf
+75,13-10384,2014-09-10,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2814983/united-states-v-ronald-mcgregor/
+76,13-10563,2014-09-10,0,1,NA,NA,published,https://www.courtlistener.com/opinion/2751516/united-states-v-michael-martinez/
+77,10-70969,2014-09-11,0,NA,NA,NA,unmatched,NA
+78,11-70325,2014-09-11,0,NA,NA,NA,unmatched,NA
+79,12-15461,2014-09-11,0,NA,NA,NA,unmatched,NA
+80,12-15470,2014-09-11,0,NA,NA,NA,unmatched,NA
+81,12-15969,2014-09-11,1,NA,NA,NA,unmatched,NA
+82,12-17503,2014-09-11,1,NA,NA,NA,unmatched,NA
+83,13-70756,2014-09-11,0,NA,NA,NA,unmatched,NA
+84,09-73798,2014-09-12,0,NA,NA,NA,unmatched,NA
+85,12-16384,2014-09-12,0,NA,NA,NA,unmatched,NA
+86,13-10456,2014-09-12,0,NA,NA,NA,unmatched,NA
+87,13-10461,2014-09-12,0,NA,NA,NA,unmatched,NA
+88,13-16803,2014-09-12,0,NA,NA,NA,unmatched,NA
+89,12-15144,2014-09-15,1,1,Civil,Fresno District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/12/22/12-15144.pdf
+90,09-72984,2014-09-16,1,NA,NA,NA,unmatched,NA
+91,10-70956,2014-09-16,1,NA,NA,NA,unmatched,NA
+92,10-72594,2014-09-16,0,NA,NA,NA,unmatched,NA
+93,11-50230,2014-09-16,0,NA,NA,NA,unmatched,NA
+94,12-70111,2014-09-16,0,NA,NA,NA,unmatched,NA
+95,12-70516,2014-09-16,0,NA,NA,NA,unmatched,NA
+97,13-35443,2014-09-17,0,NA,NA,NA,unmatched,NA
+100,11-55649,2014-10-06,0,NA,NA,NA,unmatched,NA
+101,12-56674,2014-10-06,0,1,Civil,San Diego District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/08/25/12-56674.pdf
+102,13-50352,2014-10-06,0,NA,NA,NA,unmatched,NA
+103,11-70739,2014-10-06,1,NA,NA,NA,unmatched,NA
+104,12-70422,2014-10-06,1,NA,NA,NA,unmatched,NA
+105,13-16204,2014-10-06,1,NA,NA,NA,unmatched,NA
+106,13-17082,2014-10-06,1,1,Civil,Phoenix District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/12/08/13-17082.pdf
+107,09-16951,2014-10-06,1,1,Prisoner,Fresno District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/05/07/09-16951.pdf
+108,09-73955,2014-10-06,1,NA,NA,NA,unmatched,NA
+109,10-16365,2014-10-06,1,NA,NA,NA,unmatched,NA
+110,11-70612,2014-10-06,0,NA,NA,NA,unmatched,NA
+111,12-10454,2014-10-06,0,NA,NA,NA,unmatched,NA
+112,12-16935,2014-10-06,0,NA,Habeas,Fresno District Court,review_multiple,NA
+113,13-15050,2014-10-06,0,NA,NA,NA,unmatched,NA
+114,13-15311,2014-10-06,0,NA,NA,NA,unmatched,NA
+115,13-16154,2014-10-06,1,NA,NA,NA,unmatched,NA
+116,13-35403,2014-10-06,1,NA,NA,NA,unmatched,NA
+117,13-15071,2014-10-07,0,NA,NA,NA,unmatched,NA
+118,13-15256,2014-10-07,1,NA,NA,NA,unmatched,NA
+119,13-15818,2014-10-07,1,NA,NA,NA,unmatched,NA
+120,13-16020,2014-10-07,1,1,Bankruptcy,Honolulu District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/12/05/13-16020.pdf
+121,12-55231,2014-10-07,0,NA,NA,NA,unmatched,NA
+122,12-55389,2014-10-07,1,0,Civil,Los Angeles District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/10/28/12-55389.pdf
+123,12-56937,2014-10-07,1,NA,NA,NA,unmatched,NA
+124,13-50096,2014-10-07,0,NA,NA,NA,unmatched,NA
+125,13-56410,2014-10-07,0,NA,NA,NA,unmatched,NA
+126,12-73381,2014-10-07,1,1,Agency,Board of Immigration Appeals,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/11/06/12-73381.pdf
+127,13-35343,2014-10-07,1,NA,NA,NA,unmatched,NA
+128,09-73867,2014-10-07,1,1,Agency,Board of Immigration Appeals,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/06/17/09-73867.pdf
+129,12-15029,2014-10-07,0,NA,NA,NA,unmatched,NA
+130,12-16516,2014-10-07,0,1,Prisoner,Sacramento District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/06/25/12-16516.pdf
+131,12-16561,2014-10-07,0,0,Habeas,Sacramento District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/10/22/12-16561.pdf
+132,12-16629,2014-10-07,0,NA,NA,NA,unmatched,NA
+133,12-16675,2014-10-07,0,0,Civil,Honolulu District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/10/20/12-16675.pdf
+134,12-16718,2014-10-07,1,NA,NA,NA,unmatched,NA
+135,13-15564,2014-10-07,1,NA,NA,NA,unmatched,NA
+136,13-30012,2014-10-07,1,NA,NA,NA,unmatched,NA
+137,13-35078,2014-10-07,1,NA,NA,NA,unmatched,NA
+138,13-35650,2014-10-07,1,1,Habeas,Tacoma District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/08/14/13-35650.pdf
+139,08-75177,2014-10-08,1,NA,NA,NA,unmatched,NA
+140,11-57177,2014-10-08,1,NA,NA,NA,unmatched,NA
+141,12-55908,2014-10-08,0,NA,NA,NA,unmatched,NA
+142,12-56230,2014-10-08,0,NA,NA,NA,unmatched,NA
+143,12-56289,2014-10-08,0,NA,NA,NA,unmatched,NA
+144,13-50145,2014-10-08,1,NA,NA,NA,unmatched,NA
+145,13-50306,2014-10-08,1,NA,NA,NA,unmatched,NA
+146,12-16634,2014-10-08,1,NA,NA,NA,unmatched,NA
+147,13-10464,2014-10-08,1,1,Criminal,Phoenix District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/10/23/13-10464.pdf
+148,12-73724,2014-10-08,1,NA,NA,NA,unmatched,NA
+149,13-35050,2014-10-08,1,NA,NA,NA,unmatched,NA
+150,13-35163,2014-10-08,1,1,Civil,Portland District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/06/29/13-35163.pdf
+151,10-73882,2014-10-08,0,NA,NA,NA,unmatched,NA
+152,11-15189,2014-10-08,1,NA,NA,NA,unmatched,NA
+153,12-15878,2014-10-08,1,NA,NA,NA,unmatched,NA
+154,12-16832,2014-10-08,0,NA,NA,NA,unmatched,NA
+155,12-16913,2014-10-08,1,1,Civil,Reno District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2016/06/08/12-16913.pdf
+156,12-16916,2014-10-08,1,1,Civil,San Francisco District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/12/16/12-16916.pdf
+157,13-10650,2014-10-08,0,NA,NA,NA,unmatched,NA
+158,13-16195,2014-10-08,1,NA,NA,NA,unmatched,NA
+159,13-35655,2014-10-08,1,1,Civil,Spokane District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/12/30/13-35655.pdf
+160,13-35925,2014-10-08,1,NA,NA,NA,unmatched,NA
+161,12-16268,2014-10-08,1,0,Civil,Honolulu District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/10/30/12-16268.pdf
+162,13-15071,2014-10-09,1,NA,NA,NA,unmatched,NA
+163,13-15486,2014-10-09,1,1,Civil,Honolulu District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/06/05/13-15486.pdf
+164,13-16566,2014-10-09,1,0,Habeas,Saipan District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/11/26/13-16566.pdf
+165,13-70295,2014-10-09,1,1,Agency,Board of Immigration Appeals,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/05/22/13-70295.pdf
+166,11-70500,2014-10-09,1,NA,NA,NA,unmatched,NA
+167,12-56733,2014-10-09,1,NA,NA,NA,unmatched,NA
+168,13-35284,2014-10-09,1,1,Civil,Billings District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/03/26/13-35284.pdf
+169,13-35689,2014-10-09,1,NA,NA,NA,unmatched,NA
+170,12-16539,2014-10-09,0,NA,NA,NA,unmatched,NA
+171,12-16665,2014-10-09,0,1,Civil,Sacramento District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/03/16/12-16665.pdf
+172,12-16773,2014-10-09,0,NA,NA,NA,unmatched,NA
+173,12-16818,2014-10-09,0,NA,NA,NA,unmatched,NA
+174,13-15565,2014-10-09,0,NA,NA,NA,unmatched,NA
+175,12-72309,2014-10-09,1,NA,NA,NA,unmatched,NA
+176,13-35370,2014-10-09,1,NA,NA,NA,unmatched,NA
+177,13-35418,2014-10-09,1,NA,NA,NA,unmatched,NA
+178,13-35726,2014-10-09,1,NA,NA,NA,unmatched,NA
+179,12-50192,2014-10-10,0,NA,NA,NA,unmatched,NA
+180,12-56194,2014-10-10,0,NA,NA,NA,unmatched,NA
+181,13-35357,2014-10-10,1,NA,NA,NA,unmatched,NA
+182,11-70333,2014-10-10,0,NA,NA,NA,unmatched,NA
+183,12-16797,2014-10-10,0,1,Civil,Oakland District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/12/01/12-16797.pdf
+184,12-70079,2014-10-22,0,0,NA,NA,unpublished,https://www.courtlistener.com/opinion/2806621/physicians-for-social-responsibility-los-angeles-v-us-environmental/
+185,12-72358,2014-10-22,0,NA,NA,NA,review_multiple,NA
+186,13-70167,2014-10-22,0,NA,NA,NA,unmatched,NA
+187,12-35266,2014-10-27,0,0,Civil,Western District of Washingto,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/12/19/12-35266mem.pdf
+188,09-71644,2014-11-17,0,0,Agency,Board of Immigration Appeals,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2015/10/30/09-71644.pdf
+189,10-57031,2014-11-17,0,NA,NA,NA,unmatched,NA
+190,11-55288,2014-11-17,0,NA,NA,NA,unmatched,NA
+191,14-55113,2014-11-17,0,NA,NA,NA,unmatched,NA
+192,12-35569,2014-11-17,1,0,Habeas,Portland District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/12/15/12-35569.pdf
+193,13-30171,2014-11-17,1,0,Criminal,Seattle District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/12/02/13-30171.pdf
+194,13-30233,2014-11-17,1,NA,NA,NA,unmatched,NA
+195,12-10171,2014-11-17,0,NA,NA,NA,unmatched,NA
+196,12-15262,2014-11-17,0,NA,NA,NA,unmatched,NA
+197,12-15669,2014-11-17,0,NA,NA,NA,unmatched,NA
+198,12-55030,2014-11-17,0,NA,NA,NA,unmatched,NA
+199,13-10248,2014-11-17,0,NA,NA,NA,unmatched,NA
+200,14-15507,2014-11-17,0,NA,NA,NA,unmatched,NA
+201,10-71954,2014-11-18,1,NA,NA,NA,unmatched,NA
+202,12-50344,2014-11-18,1,NA,NA,NA,unmatched,NA
+203,12-55844,2014-11-18,0,NA,NA,NA,unmatched,NA
+204,12-56417,2014-11-18,0,NA,NA,NA,unmatched,NA
+205,13-50033,2014-11-18,0,1,Criminal,San Diego District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/06/29/13-50033.pdf
+206,13-50125,2014-11-18,1,1,Criminal,Los Angeles District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/04/30/13-50125.pdf
+207,13-50252,2014-11-18,0,NA,NA,NA,unmatched,NA
+208,13-56996,2014-11-18,0,1,Civil,Santa Ana District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/06/29/13-56996.pdf
+209,13-35806,2014-11-18,1,NA,NA,NA,unmatched,NA
+210,13-36124,2014-11-18,1,NA,NA,NA,unmatched,NA
+211,14-35296,2014-11-18,1,NA,NA,NA,unmatched,NA
+212,10-73148,2014-11-18,0,0,Agency,Board of Immigration Appeals,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2015/02/09/10-73148.pdf
+213,12-16483,2014-11-18,0,NA,NA,NA,unmatched,NA
+214,12-16936,2014-11-18,1,NA,NA,NA,unmatched,NA
+215,13-10147,2014-11-18,0,NA,NA,NA,unmatched,NA
+216,13-10274,2014-11-18,1,NA,NA,NA,unmatched,NA
+217,13-10309,2014-11-18,0,NA,NA,NA,unmatched,NA
+218,14-15694,2014-11-18,1,NA,NA,NA,unmatched,NA
+219,11-56634,2014-11-19,1,NA,NA,NA,unmatched,NA
+220,11-70601,2014-11-19,1,0,Agency,Board of Immigration Appeals,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/12/04/11-70601.pdf
+221,11-73620,2014-11-19,1,NA,NA,NA,unmatched,NA
+222,12-56515,2014-11-19,0,NA,NA,NA,unmatched,NA
+223,12-70014,2014-11-19,0,NA,NA,NA,unmatched,NA
+224,13-50325,2014-11-19,0,NA,NA,NA,unmatched,NA
+225,13-50428,2014-11-19,1,NA,NA,NA,unmatched,NA
+226,13-50540,2014-11-19,0,NA,NA,NA,unmatched,NA
+227,13-30296,2014-11-19,1,NA,NA,NA,unmatched,NA
+228,13-30366,2014-11-19,1,NA,NA,NA,unmatched,NA
+229,14-35173,2014-11-19,1,NA,NA,NA,unmatched,NA
+230,11-70772,2014-11-19,0,0,Agency,Board of Immigration Appeals,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2015/02/19/11-70772.pdf
+231,12-16590,2014-11-19,0,1,Civil,Sacramento District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/05/19/12-16590.pdf
+232,12-16688,2014-11-19,0,NA,NA,NA,unmatched,NA
+233,12-16813,2014-11-19,0,0,Civil,Fresno District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2015/03/20/12-16813.pdf
+234,12-16857,2014-11-19,0,1,Civil,Sacramento District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/03/05/12-16857.pdf
+235,12-17564,2014-11-19,0,NA,NA,NA,unmatched,NA
+236,13-10281,2014-11-19,0,0,Criminal,Las Vegas District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2015/03/10/13-10281.pdf
+237,13-10534,2014-11-19,0,NA,NA,NA,unmatched,NA
+238,13-15474,2014-11-19,0,NA,NA,NA,unmatched,NA
+239,13-15691,2014-11-19,1,NA,NA,NA,unmatched,NA
+240,08-72896,2014-11-20,0,NA,NA,NA,unmatched,NA
+241,11-70086,2014-11-20,1,NA,NA,NA,unmatched,NA
+242,12-56171,2014-11-20,1,NA,NA,NA,unmatched,NA
+243,12-57309,2014-11-20,0,NA,NA,NA,unmatched,NA
+244,13-50302,2014-11-20,0,NA,NA,NA,unmatched,NA
+245,13-50528,2014-11-20,1,NA,NA,NA,unmatched,NA
+246,14-50129,2014-11-20,1,NA,NA,NA,unmatched,NA
+247,12-99003,2014-11-20,1,NA,NA,NA,unmatched,NA
+248,11-71282,2014-11-20,0,NA,NA,NA,unmatched,NA
+249,12-10215,2014-11-20,1,NA,NA,NA,unmatched,NA
+250,12-15271,2014-11-20,1,NA,NA,NA,unmatched,NA
+251,12-16883,2014-11-20,0,0,Civil,Prescott District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/12/04/12-16883.pdf
+252,12-16972,2014-11-20,0,NA,NA,NA,unmatched,NA
+253,12-17151,2014-11-20,1,NA,NA,NA,unmatched,NA
+254,13-10686,2014-11-20,0,NA,NA,NA,unmatched,NA
+255,13-16991,2014-11-20,0,NA,NA,NA,unmatched,NA
+256,14-70158,2014-11-20,0,1,Original Proceeding,Las Vegas District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/03/27/14-70158.pdf
+257,12-50371,2014-11-21,1,NA,NA,NA,unmatched,NA
+258,12-55100,2014-11-21,0,NA,NA,NA,unmatched,NA
+259,12-56397,2014-11-21,1,NA,NA,NA,unmatched,NA
+260,12-56698,2014-11-21,0,NA,NA,NA,unmatched,NA
+261,13-50247,2014-11-21,1,NA,NA,NA,unmatched,NA
+262,13-50517,2014-11-21,1,NA,NA,NA,unmatched,NA
+263,13-56442,2014-11-21,0,0,Habeas,Los Angeles District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2015/01/02/13-56442.pdf
+264,12-36064,2014-11-21,1,NA,NA,NA,unmatched,NA
+265,13-35946,2014-11-21,1,0,Habeas,Pendleton District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/12/15/13-35946.pdf
+266,10-73083,2014-11-21,0,NA,NA,NA,unmatched,NA
+267,11-15472,2014-11-21,0,NA,Civil,Sacramento District Court,review_multiple,NA
+268,12-16906,2014-11-21,1,NA,NA,NA,unmatched,NA
+269,12-16958,2014-11-21,0,NA,NA,NA,unmatched,NA
+270,12-16980,2014-11-21,0,1,Civil,Prescott District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/01/26/12-16980.pdf
+271,12-16983,2014-11-21,0,NA,NA,NA,unmatched,NA
+272,12-17439,2014-11-21,0,NA,NA,NA,unmatched,NA
+273,12-17601,2014-11-21,0,NA,NA,NA,unmatched,NA
+274,12-17739,2014-11-21,0,NA,NA,NA,unmatched,NA
+275,12-72326,2014-11-21,1,1,Agency,Board of Immigration Appeals,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2016/03/31/12-72326.pdf
+276,12-72464,2014-11-21,0,NA,Tax Court,"Tax Court, Int Revenue Service",review_multiple,NA
+277,12-72527,2014-11-21,0,1,Tax Court,Commissioner of Internal Rev,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2014/12/22/12-72527.pdf
+278,13-16285,2014-12-03,1,NA,NA,NA,unmatched,NA
+279,09-56130,2014-12-08,0,NA,NA,NA,unmatched,NA
+280,10-56450,2014-12-08,1,NA,NA,NA,unmatched,NA
+281,12-55024,2014-12-08,0,1,Habeas,Los Angeles District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/07/01/12-55024.pdf
+282,12-55041,2014-12-08,0,NA,NA,NA,unmatched,NA
+283,13-50237,2014-12-08,0,NA,NA,NA,unmatched,NA
+284,13-50485,2014-12-08,0,NA,NA,NA,unmatched,NA
+285,14-50027,2014-12-08,0,NA,NA,NA,unmatched,NA
+286,14-50335,2014-12-08,1,NA,NA,NA,unmatched,NA
+287,14-56779,2014-12-08,0,1,Civil,San Diego District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/01/08/14-56779.pdf
+288,12-10345,2014-12-08,0,0,Criminal,Las Vegas District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2015/03/05/12-10345.pdf
+289,12-17105,2014-12-08,1,NA,NA,NA,unmatched,NA
+290,12-17133,2014-12-08,1,0,Civil,Oakland District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2015/02/12/12-17133.pdf
+291,12-70076,2014-12-08,0,NA,NA,NA,unmatched,NA
+292,12-74122,2014-12-08,0,NA,NA,NA,unmatched,NA
+293,13-15378,2014-12-08,1,NA,NA,NA,unmatched,NA
+294,14-10124,2014-12-08,1,NA,NA,NA,unmatched,NA
+295,13-35290,2014-12-08,1,NA,NA,NA,unmatched,NA
+296,12-50081,2014-12-09,0,NA,NA,NA,unmatched,NA
+297,12-50608,2014-12-09,1,1,Criminal,Los Angeles District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/06/12/12-50608.pdf
+298,12-56958,2014-12-09,0,NA,NA,NA,unmatched,NA
+299,12-57089,2014-12-09,0,NA,NA,NA,unmatched,NA
+300,12-57116,2014-12-09,0,NA,NA,NA,unmatched,NA
+301,13-50465,2014-12-09,1,NA,NA,NA,unmatched,NA
+302,13-50515,2014-12-09,0,1,Criminal,Los Angeles District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/02/11/13-50515.pdf
+303,13-56140,2014-12-09,0,NA,NA,NA,unmatched,NA
+304,13-56829,2014-12-09,1,NA,NA,NA,unmatched,NA
+305,11-71390,2014-12-09,0,NA,NA,NA,unmatched,NA
+306,12-16234,2014-12-09,1,NA,NA,NA,unmatched,NA
+307,12-16601,2014-12-09,0,NA,NA,NA,unmatched,NA
+308,12-16803,2014-12-09,0,NA,NA,NA,unmatched,NA
+309,13-10269,2014-12-09,0,NA,NA,NA,unmatched,NA
+310,13-15537,2014-12-09,1,NA,NA,NA,unmatched,NA
+311,13-15799,2014-12-09,0,NA,NA,NA,unmatched,NA
+312,13-16435,2014-12-09,1,NA,NA,NA,unmatched,NA
+313,13-30365,2014-12-09,1,NA,NA,NA,unmatched,NA
+314,11-71497,2014-12-10,0,NA,NA,NA,unmatched,NA
+315,12-50102,2014-12-10,1,NA,NA,NA,unmatched,NA
+316,12-55246,2014-12-10,0,NA,NA,NA,unmatched,NA
+317,12-55744,2014-12-10,0,NA,NA,NA,unmatched,NA
+318,12-55763,2014-12-10,0,NA,NA,NA,unmatched,NA
+319,12-56193,2014-12-10,0,0,Habeas,Los Angeles District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2014/12/16/12-56193.pdf
+320,13-56635,2014-12-10,1,NA,NA,NA,unmatched,NA
+321,12-17080,2014-12-10,1,NA,NA,NA,unmatched,NA
+322,13-10264,2014-12-10,0,NA,NA,NA,unmatched,NA
+323,13-10428,2014-12-10,1,NA,Criminal,Las Vegas District Court,review_multiple,NA
+324,13-10503,2014-12-10,0,NA,NA,NA,unmatched,NA
+325,13-16054,2014-12-10,1,NA,NA,NA,unmatched,NA
+326,13-16174,2014-12-10,0,NA,NA,NA,unmatched,NA
+327,13-35341,2014-12-10,1,NA,NA,NA,unmatched,NA
+328,13-35419,2014-12-10,1,NA,NA,NA,unmatched,NA
+329,14-35483,2014-12-10,1,0,Habeas,Portland District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2016/11/15/14-35483.pdf
+330,12-57059,2014-12-11,0,NA,NA,NA,unmatched,NA
+331,12-57081,2014-12-11,0,NA,NA,NA,unmatched,NA
+332,13-50348,2014-12-11,0,NA,NA,NA,unmatched,NA
+333,13-50371,2014-12-11,0,NA,NA,NA,unmatched,NA
+334,09-99023,2014-12-11,1,NA,Prisoner Death Penalty,Los Angeles District Court,review_multiple,NA
+335,12-17119,2014-12-11,0,1,Civil,Tucson District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/02/24/12-17119.pdf
+336,13-10467,2014-12-11,0,0,Criminal,Tucson District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2015/01/21/13-10467.pdf
+337,13-10500,2014-12-11,0,NA,NA,NA,unmatched,NA
+338,13-16706,2014-12-11,0,NA,NA,NA,unmatched,NA
+339,13-30057,2014-12-11,0,NA,NA,NA,unmatched,NA
+340,13-30262,2014-12-11,0,NA,NA,NA,unmatched,NA
+341,13-30361,2014-12-11,0,1,Criminal,Seattle District Court,published,https://cdn.ca9.uscourts.gov/datastore/opinions/2015/01/23/13-30361.pdf
+342,11-70898,2014-12-12,0,NA,NA,NA,unmatched,NA
+343,11-71386,2014-12-12,0,NA,NA,NA,unmatched,NA
+344,12-56058,2014-12-12,0,NA,NA,NA,unmatched,NA
+345,12-56481,2014-12-12,0,NA,NA,NA,unmatched,NA
+346,12-57130,2014-12-12,0,NA,Civil,Santa Ana District Court,review_multiple,NA
+347,12-60069,2014-12-12,0,NA,NA,NA,unmatched,NA
+348,13-50304,2014-12-12,0,NA,NA,NA,unmatched,NA
+349,13-50376,2014-12-12,0,NA,NA,NA,unmatched,NA
+350,10-72524,2014-12-12,1,NA,NA,NA,unmatched,NA
+351,11-70513,2014-12-12,1,NA,NA,NA,unmatched,NA
+352,12-17215,2014-12-12,1,NA,NA,NA,unmatched,NA
+353,12-17251,2014-12-12,0,0,Civil,San Jose District Court,unpublished,https://cdn.ca9.uscourts.gov/datastore/memoranda/2015/01/26/12-17251.pdf
+354,12-17259,2014-12-12,0,NA,NA,NA,unmatched,NA
+355,12-17271,2014-12-12,0,NA,NA,NA,unmatched,NA
+356,12-17283,2014-12-12,0,NA,NA,NA,unmatched,NA
+357,14-15133,2014-12-12,0,NA,NA,NA,unmatched,NA

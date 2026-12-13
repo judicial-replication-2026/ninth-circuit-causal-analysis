@@ -1,0 +1,39 @@
+Variable,Category,n,Percentage
+case_origin,Board of Immigration Appeals,44,12.64
+case_origin,District Court,274,78.74
+case_origin,Other,30,8.62
+case_type,Agency,50,14.37
+case_type,Bankruptcy,9,2.59
+case_type,Civil,113,32.47
+case_type,Criminal,85,24.43
+case_type,Habeas,74,21.26
+case_type,Original proceeding,1,0.29
+case_type,Prisoner,10,2.87
+case_type,Prisoner death penalty,4,1.15
+case_type,Tax Court,2,0.57
+hearing_location,"Anchorage, AK",6,1.72
+hearing_location,"Hagatna, Guam",2,0.57
+hearing_location,"Honolulu, HI",8,2.3
+hearing_location,"Pasadena, CA",123,35.34
+hearing_location,"Phoenix, AZ",7,2.01
+hearing_location,"Portland, OR",19,5.46
+hearing_location,"San Francisco, CA",153,43.97
+hearing_location,"Seattle, WA",29,8.33
+hearing_location,"U. of Hawaii, Manoa",1,0.29
+hearing_month,2014-08,60,17.24
+hearing_month,2014-09,35,10.06
+hearing_month,2014-10,87,25
+hearing_month,2014-11,88,25.29
+hearing_month,2014-12,78,22.41
+panel_has_female,0,88,25.29
+panel_has_female,1,260,74.71
+panel_has_minority,0,126,36.21
+panel_has_minority,1,222,63.79
+panel_n_democratic,0,6,1.72
+panel_n_democratic,1,77,22.13
+panel_n_democratic,2,154,44.25
+panel_n_democratic,3,111,31.9
+precedent,0,251,72.13
+precedent,1,97,27.87
+video,0,219,62.93
+video,1,129,37.07

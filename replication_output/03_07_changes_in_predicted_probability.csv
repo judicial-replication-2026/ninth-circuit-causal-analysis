@@ -1,0 +1,12 @@
+Variable,Comparison,CIPP,ciLB,ciUB,Significant
+video,Video vs No video,4.077540510244834,-6.962520699819459,14.72218958174035,Not significant
+panel_has_female,Present vs Absent,4.975176088293501,-7.922713523632928,16.777255463734047,Not significant
+panel_has_minority,Present vs Absent,0.6472439307357608,-10.17852918125857,11.54076552461048,Not significant
+democratic_group,2 vs 0-1,5.785871395635081,-6.826525495774223,20.351271286180015,Not significant
+democratic_group,3 vs 0-1,10.0271436897183,-4.1817019915554745,26.83726418746889,Not significant
+case_type_group,Agency vs Civil,-20.97967180828363,-38.072900197068016,-9.539183780165047,Significant
+case_type_group,Criminal vs Civil,-9.808852082647284,-22.972553310513774,0.2739194550545661,Not significant
+case_type_group,Habeas vs Civil,-15.8694599567205,-30.323100852668784,-5.616277685441967,Significant
+case_type_group,Prisoner vs Civil,10.21803149604171,-14.622825307603318,43.66515042513814,Not significant
+case_type_group,Other vs Civil,16.762841130174547,-6.64843082247029,44.716683504046486,Not significant
+origin_group,Non-district Court vs District Court,39.770709779531764,11.783332562505066,59.81085399646175,Significant

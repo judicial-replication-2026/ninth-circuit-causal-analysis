@@ -1,0 +1,4 @@
+Group,N,Missing,Observed,Attrition_pct
+Overall,354,6,348,1.69
+Control,221,2,219,0.9
+Treatment,133,4,129,3.01

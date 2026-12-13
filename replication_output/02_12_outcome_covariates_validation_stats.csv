@@ -1,0 +1,4 @@
+variable,total_hearings,reference_available,complete_extractions,missing_extractions,comparable_observations,successful_matches,mismatches,extraction_coverage,conditional_agreement,reference_match_rate
+Precedent,354,110,341,13,107,107,0,0.963276836158192,1,0.9727272727272728
+Case type,354,85,344,10,84,84,0,0.9717514124293786,1,0.9882352941176471
+Case origin (grouped),354,85,346,8,85,84,1,0.9774011299435028,0.9882352941176471,0.9882352941176471
