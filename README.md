@@ -29,51 +29,189 @@ All external data sources were last accessed on 13 December 2026.
 
 Variable definitions will be documented separately in `CODEBOOK.md`.
 
-The following inventory identifies the data files used or generated during replication, their locations relative to the repository root and their role in constructing the final analytical dataset.
+The following inventory identifies the data files used or generated during replication, their locations relative to the repository root and their role in constructing the final analytical dataset. Filenames and subpaths in the inventory are relative to the directory identified in each group heading.
 
 Numbered filenames follow the format SS_NN_description.ext, where SS identifies the R script and NN identifies the section within that script. For example, `01_04_full_hearing_archive.rds` originates from Script 01, Section 1.4. This allows files to be traced directly to the relevant stage of the code.
 
-| **File or folder (relative to section directory)** | **Source / origin** | **Contents / purpose** |
-| --- | --- | --- |
-| **Raw data — `data_raw/`** |  |  |
-| `media-1.gz` to `media-4.gz` | Ninth Circuit Court Archives | Hearing records and recording metadata. |
-| `opinions-1.gz` to `opinions-4.gz` | Ninth Circuit Court Archives | Published judicial opinions. |
-| `memoranda-1.gz` to `memoranda-4.gz` | Ninth Circuit Court Archives | Unpublished judicial memoranda. |
-| `courtlistener_decision_search_results.csv` | CourtListener API | Supplementary judicial decision search results. |
-| `fjc_judges.csv` | Federal Judicial Center | Judicial biographies and appointment information. |
-| **Processed data — `data_processed/`** |  |  |
-| `01_04_full_hearing_archive.rds` | Script 01, Section 1.4 | Combined hearing archive. |
-| `01_05_full_decision_archive.rds` | Script 01, Section 1.5 | Combined decision archive. |
-| `01_08_initial_study_sample.csv` | Script 01, Section 1.8 | Initial hearing-level sample (360 hearings). |
-| `01_08_initial_study_sample.rds` | Script 01, Section 1.8 | R version of the initial sample. |
-| `02_05_eligible_hearings.rds` | Script 02, Section 2.5 | Eligible hearings after panel exclusions (354 expected). |
-| `02_06_judicial_demographics_lookup.csv` | Script 02, Section 2.6 | Reference data for matching judges to FJC records. |
-| `02_09_verified_judicial_names.rds` | Script 02, Section 2.9 | Verified judicial identities. |
-| `02_10_hearings_with_demographics.rds` | Script 02, Section 2.10 | Hearing records merged with judicial demographics. |
-| `02_12_llm_outcome_covariates_comparison.rds` | Script 02, Section 2.12 | Comparison of LLM legal extraction and reference data. |
-| `02_13_verified_outcome_covariates.rds` | Script 02, Section 2.13 | Verified judicial outcomes and legal covariates. |
-| **LLM extraction inputs and outputs — `replication_output/`** |  |  |
-| `02_07_llm_judicial_names_input/` | Script 02, Section 2.7 | 12 expected CSV batches for full-name identification. |
-| `02_08_llm_judicial_names_output/` | ChatGPT / Justia; Section 2.8 | 12 expected CSV batches of extracted judicial names. |
-| `02_11_llm_outcome_covariates_input/` | Script 02, Section 2.11 | 18 expected CSV batches for outcome and covariate extraction. |
-| `02_12_llm_outcome_covariates_output/` | ChatGPT / Justia; Section 2.12 | 18 expected CSV batches of extracted legal data. |
-| **Human verification and validation records — `replication_output/`** |  |  |
-| `02_08_llm_judicial_names_output/02_09_human_verified_judicial_names.xlsx` | Manual verification; Section 2.9 | Human-verified judicial identities. |
-| `02_12_llm_outcome_covariates_output/02_13_human_verified_outcome_covariates.xlsx` | Manual verification; Section 2.13 | Human-verified judicial outcomes and legal covariates. |
-| `02_07_judicial_names_validation_reference.csv` | Script 02, Section 2.7 | Reference records for name-extraction validation. |
-| `02_11_outcome_covariates_validation_reference.csv` | Script 02, Section 2.11 | Reference records for legal-extraction validation. |
-| `02_12_outcome_covariates_review_flags.csv` | Script 02, Section 2.12 | Records flagged for manual review. |
-| `02_12_outcome_covariates_validation_stats.csv` | Script 02, Section 2.12 | Validation statistics for legal extraction. |
-| **Final analytical datasets — `replication_output/`** |  |  |
-| `02_13_final_analytical_dataset.csv` | Script 02, Section 2.13 | Final analytical sample (348 expected hearings). |
-| `02_13_hearings_excluded_missing_outcomes.csv` | Script 02, Section 2.13 | Hearings excluded for unresolved outcomes (six expected). |
-| `02_13_outcome_attrition_by_treatment.csv` | Script 02, Section 2.13 | Outcome attrition summarised by treatment group. |
+<table>
+  <thead>
+    <tr>
+      <th width="40%">File or folder</th>
+      <th width="25%">Source / origin</th>
+      <th width="35%">Contents / purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td colspan="3"><strong>Raw data — <code>data_<wbr>raw/<wbr></code></strong></td></tr>
+    <tr>
+      <td><code>media-1.gz</code> to <code>media-4.gz</code></td>
+      <td>Ninth Circuit Court Archives</td>
+      <td>Hearing records and recording metadata.</td>
+    </tr>
+    <tr>
+      <td><code>opinions-1.gz</code> to <code>opinions-4.gz</code></td>
+      <td>Ninth Circuit Court Archives</td>
+      <td>Published judicial opinions.</td>
+    </tr>
+    <tr>
+      <td><code>memoranda-1.gz</code> to <code>memoranda-4.gz</code></td>
+      <td>Ninth Circuit Court Archives</td>
+      <td>Unpublished judicial memoranda.</td>
+    </tr>
+    <tr>
+      <td><code>courtlistener_<wbr>decision_<wbr>search_<wbr>results.csv</code></td>
+      <td>CourtListener API</td>
+      <td>Supplementary judicial decision search results.</td>
+    </tr>
+    <tr>
+      <td><code>fjc_<wbr>judges.csv</code></td>
+      <td>Federal Judicial Center</td>
+      <td>Judicial biographies and appointment information.</td>
+    </tr>
+    <tr><td colspan="3"><strong>Processed data — <code>data_<wbr>processed/<wbr></code></strong></td></tr>
+    <tr>
+      <td><code>01_<wbr>04_<wbr>full_<wbr>hearing_<wbr>archive.rds</code></td>
+      <td>Script 01, Section 1.4</td>
+      <td>Combined hearing archive.</td>
+    </tr>
+    <tr>
+      <td><code>01_<wbr>05_<wbr>full_<wbr>decision_<wbr>archive.rds</code></td>
+      <td>Script 01, Section 1.5</td>
+      <td>Combined decision archive.</td>
+    </tr>
+    <tr>
+      <td><code>01_<wbr>08_<wbr>initial_<wbr>study_<wbr>sample.csv</code></td>
+      <td>Script 01, Section 1.8</td>
+      <td>Initial hearing-level sample (360 hearings).</td>
+    </tr>
+    <tr>
+      <td><code>01_<wbr>08_<wbr>initial_<wbr>study_<wbr>sample.rds</code></td>
+      <td>Script 01, Section 1.8</td>
+      <td>R version of the initial sample.</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>05_<wbr>eligible_<wbr>hearings.rds</code></td>
+      <td>Script 02, Section 2.5</td>
+      <td>Eligible hearings after panel exclusions (354 expected).</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>06_<wbr>judicial_<wbr>demographics_<wbr>lookup.csv</code></td>
+      <td>Script 02, Section 2.6</td>
+      <td>Reference data for matching judges to FJC records.</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>09_<wbr>verified_<wbr>judicial_<wbr>names.rds</code></td>
+      <td>Script 02, Section 2.9</td>
+      <td>Verified judicial identities.</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>10_<wbr>hearings_<wbr>with_<wbr>demographics.rds</code></td>
+      <td>Script 02, Section 2.10</td>
+      <td>Hearing records merged with judicial demographics.</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>12_<wbr>llm_<wbr>outcome_<wbr>covariates_<wbr>comparison.rds</code></td>
+      <td>Script 02, Section 2.12</td>
+      <td>Comparison of LLM legal extraction and reference data.</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>13_<wbr>verified_<wbr>outcome_<wbr>covariates.rds</code></td>
+      <td>Script 02, Section 2.13</td>
+      <td>Verified judicial outcomes and legal covariates.</td>
+    </tr>
+    <tr><td colspan="3"><strong>LLM extraction inputs and outputs — <code>replication_<wbr>output/<wbr></code></strong></td></tr>
+    <tr>
+      <td><code>02_<wbr>07_<wbr>llm_<wbr>judicial_<wbr>names_<wbr>input/<wbr></code></td>
+      <td>Script 02, Section 2.7</td>
+      <td>12 expected CSV batches for full-name identification.</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>08_<wbr>llm_<wbr>judicial_<wbr>names_<wbr>output/<wbr></code></td>
+      <td>ChatGPT / Justia; Section 2.8</td>
+      <td>12 expected CSV batches of extracted judicial names.</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>11_<wbr>llm_<wbr>outcome_<wbr>covariates_<wbr>input/<wbr></code></td>
+      <td>Script 02, Section 2.11</td>
+      <td>18 expected CSV batches for outcome and covariate extraction.</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>12_<wbr>llm_<wbr>outcome_<wbr>covariates_<wbr>output/<wbr></code></td>
+      <td>ChatGPT / Justia; Section 2.12</td>
+      <td>18 expected CSV batches of extracted legal data.</td>
+    </tr>
+    <tr><td colspan="3"><strong>Human verification and validation records — <code>replication_<wbr>output/<wbr></code></strong></td></tr>
+    <tr>
+      <td><code>02_<wbr>08_<wbr>llm_<wbr>judicial_<wbr>names_<wbr>output/<wbr></code><br><code>02_<wbr>09_<wbr>human_<wbr>verified_<wbr>judicial_<wbr>names.xlsx</code></td>
+      <td>Manual verification; Section 2.9</td>
+      <td>Human-verified judicial identities.</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>12_<wbr>llm_<wbr>outcome_<wbr>covariates_<wbr>output/<wbr></code><br><code>02_<wbr>13_<wbr>human_<wbr>verified_<wbr>outcome_<wbr>covariates.xlsx</code></td>
+      <td>Manual verification; Section 2.13</td>
+      <td>Human-verified judicial outcomes and legal covariates.</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>07_<wbr>judicial_<wbr>names_<wbr>validation_<wbr>reference.csv</code></td>
+      <td>Script 02, Section 2.7</td>
+      <td>Reference records for name-extraction validation.</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>11_<wbr>outcome_<wbr>covariates_<wbr>validation_<wbr>reference.csv</code></td>
+      <td>Script 02, Section 2.11</td>
+      <td>Reference records for legal-extraction validation.</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>12_<wbr>outcome_<wbr>covariates_<wbr>review_<wbr>flags.csv</code></td>
+      <td>Script 02, Section 2.12</td>
+      <td>Records flagged for manual review.</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>12_<wbr>outcome_<wbr>covariates_<wbr>validation_<wbr>stats.csv</code></td>
+      <td>Script 02, Section 2.12</td>
+      <td>Validation statistics for legal extraction.</td>
+    </tr>
+    <tr><td colspan="3"><strong>Final analytical datasets — <code>replication_<wbr>output/<wbr></code></strong></td></tr>
+    <tr>
+      <td><code>02_<wbr>13_<wbr>final_<wbr>analytical_<wbr>dataset.csv</code></td>
+      <td>Script 02, Section 2.13</td>
+      <td>Final analytical sample (348 expected hearings).</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>13_<wbr>hearings_<wbr>excluded_<wbr>missing_<wbr>outcomes.csv</code></td>
+      <td>Script 02, Section 2.13</td>
+      <td>Hearings excluded for unresolved outcomes (six expected).</td>
+    </tr>
+    <tr>
+      <td><code>02_<wbr>13_<wbr>outcome_<wbr>attrition_<wbr>by_<wbr>treatment.csv</code></td>
+      <td>Script 02, Section 2.13</td>
+      <td>Outcome attrition summarised by treatment group.</td>
+    </tr>
+  </tbody>
+</table>
 
-| **File or folder (relative to section directory)** | **Source / origin** | **Contents / purpose** |
-| --- | --- | --- |
-| **Supporting provenance materials — `data_provenance/`** |  |  |
-| `courtlistener_raw_24.rds` | CourtListener API | Original 24 API responses retained for provenance. |
-| `courtlistener_cache/` | CourtListener API | Cached API responses retained for provenance. |
+<table>
+  <thead>
+    <tr>
+      <th width="40%">File or folder</th>
+      <th width="25%">Source / origin</th>
+      <th width="35%">Contents / purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td colspan="3"><strong>Supporting provenance materials — <code>data_<wbr>provenance/<wbr></code></strong></td></tr>
+    <tr>
+      <td><code>courtlistener_<wbr>raw_<wbr>24.rds</code></td>
+      <td>CourtListener API</td>
+      <td>Original 24 API responses retained for provenance.</td>
+    </tr>
+    <tr>
+      <td><code>courtlistener_<wbr>cache/<wbr></code></td>
+      <td>CourtListener API</td>
+      <td>Cached API responses retained for provenance.</td>
+    </tr>
+  </tbody>
+</table>
 
 These supporting provenance materials are retained for auditing the original extraction and are not required to run the replication scripts.
 
@@ -85,15 +223,60 @@ The original LLM prompts are stored in `llm_prompts/`: `01_Judicial_Names_Prompt
 
 The replication scripts were run using R 4.5.2 (31 October 2025) on macOS Sonoma 14.7.6 (Apple Silicon, ARM64). The following package versions were recorded in the replication environment.
 
-| **Package** | **Version** | **Package** | **Version** |
-| --- | --- | --- | --- |
-| tidyverse | 2.0.0 | sandwich | 3.1-1 |
-| lubridate | 1.9.4 | car | 3.1-3 |
-| jsonlite | 2.0.0 | MASS | 7.3-65 |
-| curl | 8.1.0 | broom | 1.0.13 |
-| readxl | 1.6.0 | marginaleffects | 0.32.0 |
-| stringi | 1.8.7 | pROC | 1.19.0.1 |
-| lmtest | 0.9-40 |  |  |
+<table>
+  <thead>
+    <tr>
+      <th width="32%">Package</th>
+      <th width="18%" align="center">Version</th>
+      <th width="32%">Package</th>
+      <th width="18%" align="center">Version</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>tidyverse</td>
+      <td align="center">2.0.0</td>
+      <td>sandwich</td>
+      <td align="center">3.1-1</td>
+    </tr>
+    <tr>
+      <td>lubridate</td>
+      <td align="center">1.9.4</td>
+      <td>car</td>
+      <td align="center">3.1-3</td>
+    </tr>
+    <tr>
+      <td>jsonlite</td>
+      <td align="center">2.0.0</td>
+      <td>MASS</td>
+      <td align="center">7.3-65</td>
+    </tr>
+    <tr>
+      <td>curl</td>
+      <td align="center">8.1.0</td>
+      <td>broom</td>
+      <td align="center">1.0.13</td>
+    </tr>
+    <tr>
+      <td>readxl</td>
+      <td align="center">1.6.0</td>
+      <td>marginaleffects</td>
+      <td align="center">0.32.0</td>
+    </tr>
+    <tr>
+      <td>stringi</td>
+      <td align="center">1.8.7</td>
+      <td>pROC</td>
+      <td align="center">1.19.0.1</td>
+    </tr>
+    <tr>
+      <td>lmtest</td>
+      <td align="center">0.9-40</td>
+      <td></td>
+      <td align="center"></td>
+    </tr>
+  </tbody>
+</table>
 
 ### 3.2 LLM Requirements
 
@@ -105,7 +288,7 @@ LLM-assisted judicial name extraction was conducted on 25 November 2026, followe
 
 | **Script / section** | **Randomised procedure** | **Seed** |
 | --- | --- | --- |
-| 3.7 | 5,000 multivariate normal coefficient draws using HC3 covariance. | 1 |
+| 3.7 | 5,000 multivariate normal coefficient draws using a heteroskedasticity-consistent (HC3) covariance matrix. | 1 |
 | 5.3 | Random 50:50 training and testing split. | 1 |
 
 The R seeds do not control the original LLM extraction.
@@ -133,13 +316,48 @@ The five R scripts are located in the `R Code/` directory. Script numbers in the
 - `04_Ninth_Circuit_Causal_Robustness_Validity.R`
 - `05_Ninth_Circuit_Predictive_Modelling.R`
 
-| **Script** | **Purpose** | **Input** | **Output** |
-| --- | --- | --- | --- |
-| **01** | Reads and standardises the Ninth Circuit hearing and decision archives (optional download). Constructs the video indicator and matches subsequent decisions by appeal number and chronology. Incomplete outcome coverage motivates supplementary CourtListener searches; API request limits prevented exhaustive extraction. The script imports previously extracted API results, rather than calling the API, and assesses remaining missingness. | 12 compressed court archives, `courtlistener_decision_search_results.csv`. | Combined hearing and decision archives, initial study sample (360 hearings; CSV and RDS). |
-| **02** | Corrects two panel records and retains eligible three-judge hearings. Prepares batches for LLM identification of full judicial names from Justia court documents. Validates names, applies human corrections and matches identities to FJC appointment records to construct panel characteristics. A second Justia-only LLM extraction obtains precedent status, case type and case origin. Checks classifications, prioritises human-verified non-missing entries, and assesses missingness and outcome attrition. Imports saved LLM outputs. No live LLM calls are made. | Initial sample RDS, `fjc_judges.csv`, saved judicial-name and legal LLM results, two human-verification workbooks. | Eligible hearing dataset, FJC lookup, LLM input batches and validation records, verified judicial and legal data, final analytical CSV (348 hearings), excluded-outcome CSV and attrition summary. |
-| **03** | Produces descriptive statistics and covariate balance tests on the eligible sample. Estimates three logistic models: unadjusted, judicial controls, and judicial and legal controls. Uses 5,000 coefficient simulations for reference-profile probability changes, and average probability comparisons for unadjusted and adjusted effects. | Final analytical CSV, excluded-outcome CSV. | Descriptive and balance tables, log-odds regression table, probability changes and plot, unadjusted and adjusted effect estimates. |
-| **04** | Examines potential non-compliance through longitudinal analysis of monthly non-recording rates, extrapolating a quasi-binomial 2015 trend back to the study period. Assesses outcome attrition by treatment, Fisher’s exact test and extreme-bound analysis. | Full hearing archive RDS, final analytical CSV, excluded-outcome CSV. | Backward-extrapolation table and plot, attrition rates, extreme bounds, Fisher’s exact test results (console). |
-| **05** | Provides supplementary predictive analysis for the appendix, focusing on Model 3 relative to the simpler specifications. Uses a random 50:50 training/test split and training-derived Youden thresholds to evaluate held-out performance. | Final analytical CSV. | Predictive performance table (error rate, sensitivity, specificity and AUC), ROC curves. |
+<table>
+  <thead>
+    <tr>
+      <th width="8%">Script</th>
+      <th width="48%">Purpose</th>
+      <th width="22%">Input</th>
+      <th width="22%">Output</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><strong>01</strong></td>
+      <td>Reads and standardises the Ninth Circuit hearing and decision archives (optional download). Constructs the video indicator and matches subsequent decisions by appeal number and chronology. Incomplete outcome coverage motivates supplementary CourtListener searches; API request limits prevented exhaustive extraction. The script imports previously extracted API results, rather than calling the API, and assesses remaining missingness.</td>
+      <td>12 compressed court archives, <code>courtlistener_<wbr>decision_<wbr>search_<wbr>results.csv</code>.</td>
+      <td>Combined hearing and decision archives, initial study sample (360 hearings; CSV and RDS).</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>02</strong></td>
+      <td>Corrects two panel records and retains eligible three-judge hearings. Prepares batches for LLM identification of full judicial names from Justia court documents. Validates names, applies human corrections and matches identities to FJC appointment records to construct panel characteristics. A second Justia-only LLM extraction obtains precedent status, case type and case origin. Checks classifications, prioritises human-verified non-missing entries, and assesses missingness and outcome attrition. Imports saved LLM outputs. No live LLM calls are made.</td>
+      <td>Initial sample RDS, <code>fjc_<wbr>judges.csv</code>, saved judicial-name and legal LLM results, two human-verification workbooks.</td>
+      <td>Eligible hearing dataset, FJC lookup, LLM input batches and validation records, verified judicial and legal data, final analytical CSV (348 hearings), excluded-outcome CSV and attrition summary.</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>03</strong></td>
+      <td>Produces descriptive statistics and covariate balance tests on the eligible sample. Estimates three logistic models: unadjusted, judicial controls, and judicial and legal controls. Uses 5,000 coefficient simulations for reference-profile probability changes, and average probability comparisons for unadjusted and adjusted effects.</td>
+      <td>Final analytical CSV, excluded-outcome CSV.</td>
+      <td>Descriptive and balance tables, log-odds regression table, probability changes and plot, unadjusted and adjusted effect estimates.</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>04</strong></td>
+      <td>Examines potential non-compliance through longitudinal analysis of monthly non-recording rates, extrapolating a quasi-binomial 2015 trend back to the study period. Assesses outcome attrition by treatment, Fisher’s exact test and extreme-bound analysis.</td>
+      <td>Full hearing archive RDS, final analytical CSV, excluded-outcome CSV.</td>
+      <td>Backward-extrapolation table and plot, attrition rates, extreme bounds, Fisher’s exact test results (console).</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>05</strong></td>
+      <td>Provides supplementary predictive analysis for the appendix, focusing on Model 3 relative to the simpler specifications. Uses a random 50:50 training/test split and training-derived Youden thresholds to evaluate held-out performance.</td>
+      <td>Final analytical CSV.</td>
+      <td>Predictive performance table (error rate, sensitivity, specificity and AUC), ROC curves.</td>
+    </tr>
+  </tbody>
+</table>
 
 The scripts are numbered in their intended execution order and should be run sequentially. Running scripts out of sequence may result in execution errors or inconsistent outputs. File paths in the scripts are relative to the repository root.
 
