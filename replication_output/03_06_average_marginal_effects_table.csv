@@ -1,0 +1,12 @@
+term,contrast,Model 1,Model 2,Model 3
+video,Video - No video,4.980 (5.071),4.883 (5.405),3.891 (5.284)
+democratic_group,2 - 0-1,NA,1.877 (6.327),5.057 (5.741)
+democratic_group,3 - 0-1,NA,7.668 (7.028),8.710 (6.504)
+panel_has_female,Present - Absent,NA,6.604 (5.774),4.531 (5.598)
+panel_has_minority,Present - Absent,NA,-0.611 (5.391),0.638 (5.246)
+case_type_group,Agency - Civil,NA,NA,-37.637*** (6.133)
+case_type_group,Criminal - Civil,NA,NA,-13.724* (6.850)
+case_type_group,Habeas - Civil,NA,NA,-24.818*** (6.564)
+case_type_group,Other - Civil,NA,NA,17.569 (13.743)
+case_type_group,Prisoner - Civil,NA,NA,11.329 (16.560)
+origin_group,Non-district Court - District Court,NA,NA,33.211** (10.096)
