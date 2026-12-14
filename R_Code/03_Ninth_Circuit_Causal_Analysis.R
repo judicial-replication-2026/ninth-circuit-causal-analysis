@@ -230,7 +230,7 @@ stopifnot(all(map_lgl(models, ~ .x$converged)),
 
 
 
-# 3.6 Log-Odds Regression Table
+# 3.6 Log-Odds Regression Table and Average Marginal Effects Regression Table
 
 # Calculate HC3 robust covariance matrices
 robust_matrices <- map(models, ~ vcovHC(.x, type = "HC3"))
@@ -252,6 +252,51 @@ table6_log_odds <- map2(
 
 View(table6_log_odds)
 write_csv(table6_log_odds, file.path(OUT_DIR, "03_06_log_odds_regression_table.csv"))
+
+# Calculate HC3 robust covariance matrices
+robust_matrices <- map(models, ~ vcovHC(.x, type = "HC3"))
+
+# Calculate average marginal effects for all model variables
+ame_results <- map2(
+  models, robust_matrices,
+  function(model, covariance) {
+    
+    marginaleffects::avg_comparisons(
+      model,
+      newdata = regression_data,
+      variables = setNames(
+        rep(list("reference"), length(model$xlevels)),
+        names(model$xlevels)),
+      comparison = "difference",
+      type = "response",
+      vcov = covariance) |>
+      as.data.frame()
+    
+  }) |>
+  bind_rows(.id = "Model")
+
+# Construct average marginal effects table
+table6_ame <- ame_results |>
+  mutate(
+    Stars = case_when(
+      p.value < 0.001 ~ "***",
+      p.value < 0.01 ~ "**",
+      p.value < 0.05 ~ "*",
+      TRUE ~ ""),
+    
+    Result = sprintf(
+      "%.3f%s (%.3f)",
+      100 * estimate,
+      Stars,
+      100 * std.error)) |>
+  select(term, contrast, Model, Result) |>
+  pivot_wider(
+    names_from = Model,
+    values_from = Result)
+
+View(table6_ame)
+
+write_csv(table6_ame, file.path(OUT_DIR, "03_06_average_marginal_effects_table.csv"))
 
 
 
